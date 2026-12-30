@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2주차 UX 심리학과 인지 부하 | UIUX 기획</title>
+<meta name="description" content="2027년 1학기 UIUX 기획 2주차 강의교안. 인지 부하, 힉스·피츠·제이콥의 법칙, 다크 패턴을 배우고 무신사의 옷 고르는 화면을 뜯어본다">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/lecture.css">
+</head>
+<body class="lecture" data-week="2">
+
+<div class="gnb">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><b>UIUX 기획</b> 2027년 1학기</a>
+    <nav aria-label="주차 이동">
+      <a class="home" href="../index.html">전체</a>
+      <ol id="gnb"></ol>
+    </nav>
+  </div>
+</div>
+
+<header class="top">
+  <img class="top-img" src="../images/thumbs/w02.png" alt="">
+  <div class="wrap">
+    <h1><span class="top-no">2주차</span> UX 심리학과 인지 부하</h1>
+    <p class="lede">앱이 불편했던 순간을 떠올리고, 그 이유를 사람의 심리에서 찾아 설명한다</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <main class="doc">
+
+    <p class="aim"><b>학습 목표 :</b> 앱이 불편한 이유를 심리 법칙으로 설명하고, 사용자를 돕는 설계와 속이는 설계를 구분함</p>
+
+    <section id="why">
+      <h2>사용자 심리로 화면 읽기</h2>
+      <p class="lead">앱이 불편하다는 막연한 느낌을 사용자 심리의 말로 바꿔 설명하는 눈을 기름</p>
+
+      <h3>자주 하는 말과 숨은 이유</h3>
+      <p>같은 “불편해요”도 이유를 알면 어디를 고칠지 보임</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>느낌</th><th>숨은 이유</th><th>UIUX 규칙</th></tr></thead>
+        <tbody>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>“뭐가 이렇게 많아?”</span></th><td>한 화면에 메뉴와 버튼이 너무 많아서 무엇부터 봐야 할지 정하기 어려움</td><td><b>힉스의 법칙</b> 고를 것이 많고 복잡할수록 결정하는 시간이 길어짐</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1"/><path d="M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>“자꾸 잘못 눌러요”</span></th><td>버튼이 손가락보다 작거나 옆 버튼과 붙어 있어서 다른 것이 눌림</td><td><b>피츠의 법칙</b> 크고 가까이 있는 것일수록 빠르고 정확하게 누름</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>“메뉴가 어디 있지?”</span></th><td>늘 쓰던 앱과 메뉴의 자리가 달라서 처음부터 다시 찾아야 함</td><td><b>제이콥의 법칙</b> 사용자는 다른 앱에서 익힌 방법이 여기서도 통하기를 기대함</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/><path d="M12 17h.01"/></svg>“아까 그 번호가 뭐였지?”</span></th><td>앞 화면에서 본 내용을 다음 화면에서 외워서 적어야 함</td><td><b>기억의 한계</b> 사람이 잠깐 기억할 수 있는 것은 서너 개에서 다섯 개 정도임</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10h2"/><path d="M8 10h2"/><path d="M8 16h8"/><circle cx="12" cy="12" r="10"/></svg>“읽다가 지쳤어요”</span></th><td>설명, 광고, 버튼이 한꺼번에 나와서 읽고 이해할 것이 너무 많음</td><td><b>인지 부하</b> 화면을 이해하는 데 드는 힘이 커지면 실수하거나 포기함</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>“나도 모르게 가입됐어요”</span></th><td>중요한 내용을 작게 적고 가입 버튼만 크게 보여 주어 착각하게 만듦</td><td><b>다크 패턴</b> 사용자가 원하지 않는 행동을 하도록 일부러 속인 화면임</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>화면을 볼 때 머릿속에서 일어나는 일</h3>
+      <p>버튼 하나를 누르기까지 사용자의 머리는 다섯 가지 일을 차례로 함</p>
+      <figure class="fig"><div class="scroll"><ol class="stages">
+        <li><div class="app"><b>반팔 티</b><p class="row2"><span>흰색 티</span><span>19,000원</span></p><p class="row2"><span>검은색 티</span><span>21,000원</span></p><p class="row2"><span>줄무늬 티</span><span>25,000원</span></p></div><b>봄</b>무엇이 있는지 훑어봄</li>
+        <li><div class="app"><b>반팔 티</b><p class="row2 hit"><span>흰색 티</span><span>후기 많음</span></p><p class="row2"><span>검은색 티</span><span>21,000원</span></p><p class="row2"><span>줄무늬 티</span><span>25,000원</span></p></div><b>이해함</b>무슨 뜻인지 알아차림</li>
+        <li><div class="app"><b>머릿속</b><p class="row2"><span>“아까 본 티는 얼마였지?”</span></p><p class="row2"><span>“나는 M이 맞았나?”</span></p></div><b>기억함</b>필요한 것을 떠올림</li>
+        <li><div class="app"><b>사이즈</b><p class="row2 hit"><span>M</span><span>남음</span></p><p class="row2"><span>L</span><span>남음</span></p></div><b>결정함</b>하나를 고름</li>
+        <li><div class="app"><b>흰색 티</b><p class="row2"><span>M, 19,000원</span></p><em>장바구니 담기</em></div><b>누름</b>손가락을 움직임</li>
+      </ol></div>
+      <figcaption>다섯 가지 가운데 하나만 힘들어도 사용자는 불편하다고 느낌</figcaption></figure>
+
+      <h3>이유로 말하면 달라지는 것</h3>
+      <p>느낌으로 말하면 취향 다툼이 되고, 이유로 말하면 고칠 방법이 나옴</p>
+      <dl class="cases">
+        <div><dt>“버튼이 별로예요”</dt><dd>“버튼이 작아서 옆 버튼이 자꾸 눌려요”라고 말하면 버튼을 키우고 사이를 띄우자는 답이 나옴</dd></div>
+        <div><dt>“화면이 복잡해요”</dt><dd>“한 화면에서 다섯 가지를 정해야 해요”라고 말하면 무엇을 다음 화면으로 넘길지 이야기할 수 있음</dd></div>
+        <div><dt>“왠지 찜찜해요”</dt><dd>“매달 돈이 나간다는 말이 너무 작아요”라고 말하면 그 문장을 버튼 위로 올리면 됨</dd></div>
+      </dl>
+    </section>
+
+    <section id="load">
+      <h2>인지 부하와 기억의 한계</h2>
+      <p class="lead">사람의 머리가 한 번에 다룰 수 있는 양을 알고, 화면에서 덜어낼 것을 찾는 방법을 익힘</p>
+
+      <h3>인지 부하란</h3>
+      <p>인지 부하(Cognitive Load)는 화면을 이해하고 쓰는 데 드는 머리의 힘임</p>
+      <div class="sheet "><div class="app"><b>기본 반팔 티</b><p class="row2"><span><i class="mk">1</i>쿠폰 5장</span><span>받기</span></p><p class="row2"><span>최대 할인가</span><span>17,100원</span></p><p class="row2"><span>등급 할인가</span><span>18,400원</span></p><p class="row2"><span><i class="mk">2</i>핏</span><span>세미 오버</span></p><p class="row2"><span><i class="mk">3</i>사이즈</span><span>▾</span></p><em>구매하기</em></div><ol><li><b>가격이 여러 개 나옴</b><p>쿠폰과 등급마다 값이 달라서 내가 실제로 낼 돈을 직접 계산해야 함</p></li><li><b>처음 보는 말이 나옴</b><p>“세미 오버”가 얼마나 넉넉한지 모르면 사이즈를 고르다가 손이 멈춤</p></li><li><b>고를 때 볼 정보가 멀리 있음</b><p>사이즈표가 한참 아래에 있으면 숫자를 외워서 다시 올라와야 함</p></li></ol></div>
+      <p class="key">티 한 장을 사는 일은 간단한데, 화면이 시키는 일이 많아서 어렵게 느껴지는 것임</p>
+
+      <h3>필요한 부하와 없앨 부하</h3>
+      <p>머리를 쓰는 일이 모두 나쁜 것은 아니며, 도움이 안 되는 것만 덜어내면 됨</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>구분</th><th>꼭 필요한 부하(Intrinsic)</th><th>없앨 부하(Extraneous)</th></tr></thead>
+        <tbody>
+          <tr><th>뜻</th><td>목적을 이루려면 반드시 생각해야 하는 것이며, 없애면 일을 제대로 할 수 없음</td><td>목적과 상관없이 화면 때문에 생기는 것이며, 없애도 아무 문제가 없음</td></tr>
+          <tr><th>옷 고르기의 예</th><td>어떤 옷을 얼마에 살지 정하고, 내 몸에 맞는 사이즈인지 확인함</td><td>뜻을 모르는 말을 찾아보고, 갑자기 뜬 광고를 닫고, 흩어진 쿠폰을 찾음</td></tr>
+          <tr><th>사용자의 말</th><td>“이 티가 내 바지랑 어울릴까?”</td><td>“이 버튼은 또 뭐야, 눌러도 되는 거야?”</td></tr>
+          <tr><th>할 일</th><td>입은 사진이나 후기를 보여 주어 쉽게 정하도록 도와줌</td><td>화면에서 빼거나, 쉬운 말로 바꾸거나, 나중에 보여 줌</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>기억할 수 있는 양과 묶기</h3>
+      <p>사람이 한 번에 기억하는 것은 서너 개에서 다섯 개 정도라, 의미 있는 덩어리로 묶어야 쉬움</p>
+      <div class="scroll"><table class="chunk">
+        <thead><tr><th>정보</th><th>묶기 전</th><th>묶은 뒤</th><th>쉬워지는 까닭</th></tr></thead>
+        <tbody>
+          <tr><th>전화번호</th><td>01012345678</td><td>010-1234-5678</td><td>숫자 열한 개가 세 덩어리로 줄어 듣고 바로 옮겨 적을 수 있음</td></tr>
+          <tr><th>금액</th><td>1250000원</td><td>1,250,000원 (125만 원)</td><td>0이 몇 개인지 세지 않아도 얼마인지 한눈에 알 수 있음</td></tr>
+          <tr><th>카드번호</th><td>1234567812345678</td><td>1234 5678 1234 5678</td><td>네 자리씩 실제 카드와 비교해 볼 수 있어 틀린 곳을 금방 찾음</td></tr>
+          <tr><th>메뉴</th><td>셔츠, 청바지, 후드, 운동화, 구두</td><td>상의(셔츠, 후드) 하의(청바지) 신발(운동화, 구두)</td><td>찾는 옷의 종류만 보고 어느 묶음에 있을지 짐작할 수 있음</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 이렇게 묶는 일을 청킹(Chunking), 잠깐 담아 두는 기억을 작업 기억(Working Memory)이라고 함</p>
+      <p class="who">※ 심리학자 조지 밀러(George A. Miller)는 1956년에 일곱 개 안팎으로, 넬슨 코완(Nelson Cowan)은 2010년에 서너 개에서 다섯 개로 정리함</p>
+
+      <h3>외우게 하지 말고 보여 주기</h3>
+      <p>기억해서 떠올리는 것보다 보고 알아차리는 것이 훨씬 쉬움</p>
+      <ul class="dots">
+        <li><b>본 상품</b> 어제 본 티를 모아서 보여 주면, 상품 이름이나 브랜드를 외우지 않고 사진만 보고 다시 찾을 수 있음</li>
+        <li><b>고른 옵션</b> 장바구니에도 “흰색, M”을 남겨 두면, 무엇을 골랐는지 떠올리려고 상품 화면으로 돌아가지 않아도 됨</li>
+        <li><b>검색</b> 전에 찾았던 말을 보여 주면, 정확한 이름이 생각나지 않아도 이어서 찾을 수 있음</li>
+      </ul>
+      <p class="who">※ 보고 알아차리는 일을 재인(Recognition), 도움 없이 떠올리는 일을 회상(Recall)이라고 함</p>
+
+      <h3>인지 부하를 줄이는 방법</h3>
+      <p>앞에서 본 복잡한 상품 화면도 여섯 가지를 바꾸면 이렇게 달라짐</p>
+      <div class="sheet "><div class="app"><b><i class="mk">1</i>어떤 사이즈로 살까요?</b><small><i class="mk">6</i>1 / 2 단계</small><p class="row2"><span><i class="mk">2</i>기본 반팔 티</span><span>흰색</span></p><p class="row2 hit"><span><i class="mk">3</i>M</span><span>지난번에 산 사이즈</span></p><p class="row2"><span><i class="mk">4</i>17,100원</span><span>쿠폰 적용됨</span></p><em><i class="mk">5</i>다음</em></div><ol><li><b>쉬운 말로 물음</b><p>“옵션 선택” 대신 친구에게 묻듯이 적어 읽자마자 뜻을 알 수 있음</p></li><li><b>앞에서 고른 것을 보여 줌</b><p>어떤 옷의 무슨 색인지 계속 보여서 외우거나 뒤로 돌아가지 않아도 됨</p></li><li><b>참고할 값을 먼저 보여 줌</b><p>지난번에 산 사이즈가 나와 있어 이번에도 맞을지 쉽게 판단할 수 있음</p></li><li><b>계산을 대신해 줌</b><p>쓸 수 있는 쿠폰을 미리 넣어 실제로 낼 돈 하나만 보여 줌</p></li><li><b>나눠서 물음</b><p>색상과 사이즈를 다른 화면에서 물어 한 번에 하나만 생각하게 함</p></li><li><b>남은 단계를 알려 줌</b><p>“1 / 2 단계”라고 적혀 있어 얼마나 더 해야 하는지 걱정하지 않음</p></li></ol></div>
+      <p class="who">※ 사이즈와 금액을 확인하는 화면, 그림 옆의 글자, 반품 배송비 안내처럼 꼭 알아야 할 것은 줄이지 않음</p>
+
+      <h3>AI 화면의 인지 부하</h3>
+      <p>AI는 말을 많이 할수록 똑똑해 보이지만, 사용자는 그만큼 더 읽어야 함</p>
+      <div class="sheet "><div class="ph"><p class="me">면접 때 셔츠랑 니트 중에 뭐가 나아?</p><p class="ai"><i class="mk">1</i>단정해 보이는 셔츠가 맞아요</p><p class="row"><span><i class="mk">2</i>이유 자세히 보기</span><u>열기</u></p><p class="ask"><i class="mk">3</i>셔츠는 무슨 색이 좋아?</p></div><ol><li><b>결론을 먼저 말함</b><p>긴 설명을 끝까지 읽지 않아도 답을 바로 알 수 있음</p></li><li><b>자세한 내용은 접어 둠</b><p>궁금한 사람만 열어 보게 하면 읽을 양을 스스로 정할 수 있음</p></li><li><b>이어서 물을 말을 보여 줌</b><p>빈 입력창 앞에서 무엇을 물어야 할지 고민하지 않아도 됨</p></li></ol></div>
+
+      <h3>인지 부하를 세어 보는 방법</h3>
+      <p>머릿속은 보이지 않지만, 화면이 시키는 일은 숫자로 셀 수 있음</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>세어 볼 것</th><th>세는 방법</th><th>옷 고르기의 예</th></tr></thead>
+        <tbody>
+          <tr><th>결정의 수</th><td>사용자가 둘 이상 가운데 하나를 골라야 하는 순간을 셈</td><td>색상, 사이즈, 수량을 골라야 하므로 3번임</td></tr>
+          <tr><th>입력의 수</th><td>키보드를 열어 직접 적어야 하는 칸을 셈</td><td>“흰 티”를 검색창에 한 번만 적으면 되므로 1번임</td></tr>
+          <tr><th>기억할 것</th><td>앞 화면에서 보고 지금 화면에서 떠올려야 하는 것을 셈</td><td>아래에서 본 사이즈표의 숫자를 떠올려야 하면 1개임</td></tr>
+          <tr><th>읽을 것</th><td>버튼을 누르기 전에 꼭 읽어야 하는 문장을 셈</td><td>할인 조건, 배송 안내, 반품 안내를 읽어야 하므로 3문장임</td></tr>
+        </tbody>
+      </table></div>
+      <p class="key">두 앱의 같은 기능을 세어 비교하면 어느 쪽이 편한지 숫자로 말할 수 있음</p>
+
+      <h3><em class="do">실습</em> 무신사에서 가장 복잡한 화면 찾기</h3>
+      <p>흰 티 한 장을 고르는 화면 네 장을 캡처하고, 사용자가 할 일이 가장 많은 화면을 숫자로 세어 찾음</p>
+      <ol class="todo n4">
+        <li><b>네 장면 찍기</b><p>“흰 티”를 검색해 검색 결과, 필터, 상품 화면, 사이즈 고르는 화면을 한 장씩 캡처함</p></li>
+        <li><b>사기 전에 멈추기</b><p>“구매하기”로 주문을 이어 가지 않고, 사이즈를 고르는 화면까지만 봄<br>로그인하라고 나오면 거기서 멈춤</p></li>
+        <li><b>피그마에 놓기</b><p>새 파일에 찍은 순서대로 놓고, 이름이나 주소가 보이면 네모로 덮음</p></li>
+        <li><b>세고 별표 달기</b><p>화면마다 고른 것, 적은 것, 떠올린 것의 수를 적고, 합이 가장 큰 화면에 별표를 붙임</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>캡처 4장과 별표를 단 화면 1장</p>
+      <p class="ex"><b>예시</b>흰 티 한 장을 고르는 화면의 순서</p>
+      <figure class="fig"><div class="scroll"><ol class="stages">
+        <li><div class="app"><b>흰 티</b><p class="row2 hit"><span>기본 반팔 티</span><span>19,000원</span></p><p class="row2"><span>두꺼운 티</span><span>25,000원</span></p><p class="row2"><span>긴팔 티</span><span>29,000원</span></p></div><b>검색 결과</b>볼 상품을 고름</li>
+        <li><div class="app"><b>필터</b><p class="row2 hit"><span>색상</span><span>흰색</span></p><p class="row2"><span>가격</span><span>3만 원 이하</span></p><p class="row2"><span>사이즈</span><span>M</span></p><em>상품 보기</em></div><b>필터</b>조건을 정해 줄임</li>
+        <li><div class="app"><b>기본 반팔 티</b><p class="row2"><span>19,000원</span></p><p class="row2"><span>후기</span><span>›</span></p><p class="row2"><span>사이즈표</span><span>›</span></p><em>구매하기</em></div><b>상품</b>살지 말지 살펴봄</li>
+        <li><div class="app"><b>옵션 고르기</b><p class="row2 hit"><span>흰색</span><span>고름</span></p><p class="row2"><span>M</span><span>›</span></p><p class="row2"><span>L</span><span>›</span></p></div><b>사이즈</b>색과 사이즈를 고름</li>
+        <li><div class="app"><b>여기서 멈춤</b><p class="row2"><span>주문서로 넘어가지 않음</span></p><p class="row2"><span>뒤로 나오며 한 번 더 살펴봄</span></p></div><b>멈춤</b>주문하지 않고 나옴</li>
+      </ol></div>
+      <figcaption>실제 무신사 화면은 순서와 문구가 예시와 다를 수 있으며, 보이는 그대로 캡처함</figcaption></figure>
+    </section>
+
+    <section id="laws">
+      <h2>힉스, 피츠, 제이콥의 법칙</h2>
+      <p class="lead">고르기, 누르기, 익숙함에 숨은 세 가지 법칙으로 화면이 편하거나 불편한 이유를 설명함</p>
+
+      <h3>세 가지 법칙</h3>
+      <p>고르기, 누르기, 익숙함에는 오래전부터 알려진 법칙이 있음</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>법칙</th><th>쉬운 뜻</th><th>만든 사람</th></tr></thead>
+        <tbody>
+          <tr><th>힉스의 법칙(Hick's Law)</th><td>고를 것이 많고 복잡할수록 결정이 느려지므로, 한 번에 볼 것을 줄임</td><td>영국의 심리학자 윌리엄 힉과 미국의 심리학자 레이 하이먼, 1952년</td></tr>
+          <tr><th>피츠의 법칙(Fitts's Law)</th><td>크고 가까운 것일수록 빨리 누르므로, 자주 쓰는 버튼을 크게 만듦</td><td>심리학자 폴 피츠, 1954년</td></tr>
+          <tr><th>제이콥의 법칙(Jakob's Law)</th><td>사용자는 다른 앱과 똑같이 움직이기를 기대하므로, 익숙한 방법을 따름</td><td>1주차에 나온 도널드 노먼과 UX 회사 NN/g를 함께 세운 제이콥 닐슨</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>힉스의 법칙: 고를 것이 많으면 느려짐</h3>
+      <p>선택지가 늘어날수록 사용자는 오래 망설이고, 때로는 고르기를 포기함</p>
+      <div class="menu"><div class="app"><b>전체 메뉴</b><p>상의</p><p>아우터</p><p>바지</p><p>원피스</p><p>신발</p><p>가방</p><p>모자</p><p>양말</p><p>속옷</p><p>시계</p><p>화장품</p><p>스포츠</p></div><div><p><b>후드 집업을 사려면 어디를 눌러야 할까</b></p><p>열두 개를 차례로 읽다가 “상의”인지 “아우터”인지 고민해야 겨우 누를 수 있음</p><p>많이 찾는 후드 집업을 첫 화면에 꺼내 두면 나머지를 모두 읽지 않아도 됨</p><p>메뉴를 없앤 것이 아니라, 매번 읽어야 할 것을 줄인 것임</p></div></div>
+      <ul class="dots">
+        <li><b>추천하기</b> 티 세 가지 가운데 하나에 “많이 골라요”를 붙이면, 잘 모르는 사람도 거기서부터 비교해 볼 수 있음</li>
+        <li><b>나누기</b> 옷 천 벌을 한꺼번에 보여 주지 않고 종류와 색을 먼저 고르게 하면, 볼 것이 수십 벌로 줄어듦</li>
+        <li><b>접어 두기</b> 소재나 무늬처럼 가끔 쓰는 조건은 “더 보기”에 넣어, 필요한 사람만 열게 함</li>
+      </ul>
+      <p class="who">※ 마지막 주문 확인, 약관 동의, 해지하기, AI의 결제 승인처럼 꼭 알고 골라야 하는 것은 줄이지 않음</p>
+
+      <h3>피츠의 법칙: 크고 가까우면 쉬움</h3>
+      <p>목표가 클수록, 손가락에서 가까울수록 빠르고 정확하게 누름</p>
+      <ul class="gulf">
+        <li><h4>크기<span>Size</span></h4><p>“자꾸 옆에 것이 눌려”</p>
+          <div class="ba"><div><small>아쉬움</small><div class="app"><b>사이즈</b><p class="row2"><span>S</span><u>선택</u></p><p class="row2"><span>M</span><u>선택</u></p><p class="row2"><span>L</span><u>선택</u></p></div></div><div><small>나아짐</small><div class="app"><b>사이즈</b><p class="row2 hit"><span>M</span><span>한 줄 전체를 누름</span></p><p class="row2"><span>L</span></p><p class="row2"><span>XL</span></p></div></div></div>
+          <p>글자만이 아니라 줄 전체를 누를 수 있게 함</p></li>
+        <li><h4>거리<span>Distance</span></h4><p>“손가락이 안 닿아”</p>
+          <div class="ba"><div><small>아쉬움</small><div class="app"><p class="row2"><span>뒤로</span><u>담기</u></p><p class="row2"><span>기본 반팔 티</span></p><p class="row2"><span>19,000원</span></p></div></div><div><small>나아짐</small><div class="app"><p class="row2"><span>기본 반팔 티</span></p><p class="row2"><span>19,000원</span></p><em>담기</em></div></div></div>
+          <p>자주 누르는 버튼을 엄지가 닿는 아래에 둠</p></li>
+      </ul>
+      <p class="key">안드로이드는 버튼을 가로세로 48dp(약 9mm) 이상, 버튼 사이를 8dp 이상으로 권함</p>
+      <p class="who">※ 사진 삭제처럼 되돌리기 힘든 일은 반대로 버튼을 멀리 두고 한 번 더 물어 실수를 막음</p>
+
+      <h3>제이콥의 법칙: 익숙하면 배우지 않아도 됨</h3>
+      <p>사용자는 다른 앱에서 배운 방법을 우리 앱에서도 그대로 씀</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>이미 몸에 밴 습관</th><th>어디에서 익혔을까</th><th>우리 앱이 다르게 만들면</th></tr></thead>
+        <tbody>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>검색은 위쪽에서 찾음</span></th><td>포털, 쇼핑, 동영상 앱이 대부분 검색창을 맨 위에 둠</td><td>아래쪽에 두면 검색 기능이 없는 앱이라고 생각할 수 있음</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></svg>장바구니는 오른쪽 위에 있음</span></th><td>온라인 쇼핑몰을 쓰면서 자연스럽게 익힘</td><td>“보관함”이라고 부르거나 자리를 옮기면 담은 상품을 찾아 헤맴</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>당기면 새로 고쳐짐</span></th><td>메일과 SNS에서 화면을 아래로 당겨 새 글을 봄</td><td>아무 반응이 없으면 앱이 멈춘 줄 알고 껐다가 다시 켬</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>하트는 좋아요임</span></th><td>사진과 영상에 하트를 누르며 익힘</td><td>하트를 신고나 숨기기에 쓰면 뜻하지 않은 일이 벌어짐</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 익숙한 방식을 바꿔야 한다면, 유튜브가 2017년에 그랬듯 새 화면을 미리 써 보게 하고 예전 화면으로 돌아갈 길을 둠</p>
+
+      <h3>쇼핑 앱이 고르기를 돕는 방법</h3>
+      <p>상품이 아주 많은 앱은 사용자가 덜 헤매도록 여러 장치를 곳곳에 둠</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>화면에서 찾아볼 것</th><th>사용자를 돕는 방법</th><th>이어지는 UIUX 규칙</th></tr></thead>
+        <tbody>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg>필터와 정렬</span></th><td>색상, 가격, 사이즈를 정하면 조건에 맞는 옷만 남겨서 보여 줌</td><td><b>힉스의 법칙</b> 비교할 옷이 줄어들어 망설이는 시간이 줄어듦</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 15h18"/></svg>화면 아래의 구매 버튼</span></th><td>사진과 후기를 읽으며 아래로 내려가도 버튼이 같은 자리에 있음</td><td><b>피츠의 법칙</b> 엄지 가까이에 크게 있어 찾지 않고 바로 누름</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></svg>장바구니와 하트</span></th><td>다른 쇼핑 앱에서 보던 그림과 자리를 그대로 따라 씀</td><td><b>제이콥의 법칙</b> 이미 아는 방법으로 쓸 수 있어 따로 배우지 않음</td></tr>
+          <tr><th><span class="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>최근 본 상품</span></th><td>지나친 옷을 모아 두어 이름을 몰라도 다시 찾을 수 있게 함</td><td><b>기억의 한계</b> 떠올리는 대신 보고 고르므로 외울 것이 없음</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 무신사에도 이런 장치가 있는지, 있다면 어디에 있는지 찾는 것이 첫 번째 관찰 거리임</p>
+      <p class="who">※ 법칙끼리 부딪히면 사용자에게 더 중요한 것을 먼저 골라, 자주 쓰는 메뉴는 익숙한 자리에 남기고 나머지만 접어 둠</p>
+
+      <h3>AI 화면에서 만나는 세 법칙</h3>
+      <p>메뉴 대신 말로 시키는 화면에서도 세 법칙은 모양만 바꿔 다시 나타남</p>
+      <div class="shift">
+        <figure><div class="ph" aria-hidden="true"><p class="me">흰 티 추천해 줘</p><p class="ai">자주 입는 핏에 맞춰 두 가지를 골랐어요</p><p class="row"><span>기본 핏 티</span><u>보기</u></p><p class="row"><span>넉넉한 핏 티</span><u>보기</u></p></div><figcaption><b>힉스: 골라서 줄여 줌</b>AI가 수십 개를 두세 개로 줄여 주므로, 왜 그것을 골랐는지 이유를 함께 보여 줌</figcaption></figure>
+        <figure><div class="ph" aria-hidden="true"><p class="me">흰 티 M으로 주문해 줘</p><p class="ai">흰 티 M, 19,000원에 주문할까요?</p><p class="two"><u>주문하기</u><s>수정</s></p></div><figcaption><b>피츠: 누를 일이 줄어듦</b>말로 시키면 손은 거의 움직이지 않으므로, 마지막 확인 버튼만 크고 분명하게 둠</figcaption></figure>
+        <figure><div class="ph" aria-hidden="true"><p class="ai">안녕하세요, 무엇을 도와드릴까요?</p><p class="me">지난번에 산 티 찾아 줘</p><p class="ai">3월에 산 흰 티예요</p><p class="ask">메시지 입력</p></div><figcaption><b>제이콥: 메신저를 닮음</b>처음 보는 AI도 메신저와 비슷하게 생기면 배우지 않고 바로 말을 걸 수 있음</figcaption></figure>
+      </div>
+
+      <h3>좋은 주석 쓰는 법</h3>
+      <p>화면에서 본 사실을 먼저 적고, 왜 그렇게 만들었을지 짐작한 이유를 법칙과 함께 적음</p>
+      <div class="sheet"><div class="app"><b>필터</b><p class="row2 hit"><span><i class="mk">1</i>색상</span><span>흰색</span></p><p class="row2"><span><i class="mk">2</i>최근 고른 사이즈</span><span>M</span></p><p class="row2"><span>가격</span><span>›</span></p><p class="row2"><span>브랜드</span><span>›</span></p><em><i class="mk">3</i>상품 24개 보기</em></div><ol>
+        <li><b>색상이 맨 위에 있음</b><span>힉스의 법칙</span><p>한 가지만 정해도 볼 옷이 크게 줄도록 한 것 같음</p></li>
+        <li><b>최근 고른 사이즈가 나옴</b><span>기억의 한계</span><p>지난번 사이즈를 떠올리지 않고 보고 고르게 하려는 것 같음</p></li>
+        <li><b>버튼이 아래에 크게 있음</b><span>피츠의 법칙</span><p>한 손으로 쥐고도 엄지로 바로 누르게 하려는 것 같음</p></li>
+      </ol></div>
+      <p class="who">※ 굵은 글씨는 화면에서 본 사실이고, 그 아래는 확인하기 전까지 짐작임</p>
+      <p class="who">※ “깔끔해서 좋음”처럼 느낌만 적으면 어디를 왜 고칠지 알 수 없음</p>
+
+      <h3><em class="do">실습</em> 별표 화면에서 법칙 찾기</h3>
+      <p>별표를 단 화면 한 장만 골라, 번호 세 개를 달고 이유를 한 문장씩 적음</p>
+      <ol class="todo n4">
+        <li><b>번호 세 개 달기</b><p>먼저 눈이 간 곳, 손이 멈춘 곳, 다른 앱과 다른 곳에 1, 2, 3을 차례로 적음</p></li>
+        <li><b>“왜”라고 묻기</b><p>번호마다 “왜 여기에 있을까”, “왜 이 순서일까”처럼 질문을 하나씩 적음</p></li>
+        <li><b>법칙으로 답하기</b><p>“화면에 ○○가 있음”은 본 사실로, “○○의 법칙에 따라 ○○하려는 것 같음”은 짐작으로 적음</p></li>
+        <li><b>옆 사람과 의견 나누기</b><p>서로의 주석을 읽고, 본 사실과 짐작이 섞이지 않았는지 확인함</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>번호 3개와 근거 3문장이 달린 주석 화면 1장</p>
+    </section>
+
+    <section id="dark">
+      <h2>사용자를 속이는 다크 패턴</h2>
+      <p class="lead">사람의 심리를 이용해 속이는 화면을 알아보고, 정직한 화면으로 고치는 기준을 세움</p>
+
+      <h3>다크 패턴이란</h3>
+      <p>다크 패턴(Dark Pattern)은 사용자가 원하지 않는 행동을 하도록 속이는 화면임</p>
+      <div class="sheet "><div class="app"><b><i class="mk">1</i>지금 무료로 즐기세요!</b><p class="row2"><span><i class="mk">2</i>오늘만 드리는 기회</span></p><small><i class="mk">3</i>체험 뒤 매달 9,900원이 결제됨</small><em>무료로 시작</em></div><ol><li><b>무료만 크게 말함</b><p>돈이 나간다는 사실은 빼고 듣기 좋은 말만 눈에 띄게 적음</p></li><li><b>급하게 만듦</b><p>내일도 똑같은 문구가 나온다면 서두르게 하려고 지어낸 말임</p></li><li><b>중요한 내용을 숨김</b><p>꼭 알아야 할 결제 금액을 가장 작은 글씨로 적어 지나치게 함</p></li></ol></div>
+      <p class="who">※ 2010년 UX 전문가 해리 브리그널(Harry Brignull)이 붙인 이름이며, 요즘은 속이는 디자인(Deceptive Design)이라고도 부름</p>
+
+      <h3>같은 법칙, 다른 쓰임</h3>
+      <p>사용자를 돕는 법칙을 뒤집으면 그대로 속이는 방법이 됨</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>알고 있는 법칙</th><th>사용자를 도울 때</th><th>사용자를 속일 때</th></tr></thead>
+        <tbody>
+          <tr><th>인지 부하</th><td>필요 없는 내용을 덜어내고 중요한 것만 남겨 빨리 이해하게 함</td><td>일부러 길고 어렵게 적어 읽기를 포기하고 그냥 동의하게 함</td></tr>
+          <tr><th>힉스의 법칙</th><td>고를 것을 줄여 원하는 것을 쉽게 정하게 함</td><td>거절하는 선택지를 빼거나 숨겨 하나밖에 없는 것처럼 만듦</td></tr>
+          <tr><th>피츠의 법칙</th><td>자주 쓰는 버튼을 크게 만들어 편하게 누르게 함</td><td>가입 버튼은 크게, 해지 버튼은 작고 먼 곳에 두어 찾기 어렵게 함</td></tr>
+          <tr><th>제이콥의 법칙</th><td>익숙한 모양을 그대로 써서 배우지 않고 쓰게 함</td><td>닫기 버튼처럼 생긴 그림을 눌렀더니 광고로 넘어가게 함</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>다크 패턴의 네 가지 종류와 문구</h3>
+      <p>공정거래위원회는 2026년 가이드라인에서 다크 패턴을 네 범주로 나누며, 화면에 적힌 말만 보아도 알아챌 수 있음</p>
+      <div class="scroll"><table class="four">
+        <thead><tr><th>종류</th><th>쉬운 뜻</th><th>속이는 말</th><th>바르게 고친 말</th></tr></thead>
+        <tbody>
+          <tr><th>편취형</th><td>모르는 사이에 돈을 더 내게 함</td><td>“지금 무료로 시작하세요”</td><td>“7일 뒤부터 매달 9,900원이 결제돼요”</td></tr>
+          <tr><th>오도형</th><td>착각해서 잘못 고르게 함</td><td>“해지를 취소할까요?”</td><td>“구독을 해지할까요?”</td></tr>
+          <tr><th>방해형</th><td>비교하거나 그만두기 어렵게 함</td><td>“해지는 평일에 전화로만 받아요”</td><td>“여기서 바로 해지할 수 있어요”</td></tr>
+          <tr><th>압박형</th><td>자꾸 물어 마음을 바꾸게 함</td><td>“알림을 켜 주세요”를 켤 때마다 물음</td><td>“다시 묻지 않기”를 함께 보여 줌</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ “아니요, 돈을 낭비할래요”처럼 거절을 부끄럽게 만들거나 “지금 12명이 보고 있어요”처럼 확인할 수 없는 말로 서두르게 하는 문구도 조심함</p>
+
+      <h3>법으로 막는 여섯 가지 유형</h3>
+      <p>개정 전자상거래법은 2025년 2월부터 여섯 가지 유형을 규제함</p>
+      <dl class="cases">
+        <div><dt>숨은 갱신</dt><dd>무료 체험이 끝나면 알리지 않고 유료로 바꾸는 것이며, 바뀌기 전에 날짜와 금액을 알리고 다시 물어야 함</dd></div>
+        <div><dt>순차공개 가격책정</dt><dd>숙소를 50,000원이라고 보여 준 뒤 결제 직전에 청소비를 더하는 것이며, 처음부터 모두 더한 값을 보여 주어야 함</dd></div>
+        <div><dt>특정옵션의 사전선택</dt><dd>여행 보험처럼 돈이 드는 항목에 미리 체크해 두는 것이며, 필요한 사람이 직접 고르게 비워 두어야 함</dd></div>
+        <div><dt>잘못된 계층구조</dt><dd>“혜택 받고 가입”만 크게 보여 다른 방법이 없는 것처럼 만드는 것이며, 두 버튼을 똑같이 잘 보이게 해야 함</dd></div>
+        <div><dt>취소·탈퇴 등의 방해</dt><dd>가입은 앱에서 바로 되는데 해지는 평일에 전화해야만 되는 것이며, 가입한 곳에서 해지도 할 수 있어야 함</dd></div>
+        <div><dt>반복간섭</dt><dd>알림을 거절했는데도 앱을 켤 때마다 다시 묻는 것이며, “그만 묻기”를 고를 수 있어야 함</dd></div>
+      </dl>
+      <p class="srcs"><a class="src" href="https://www.shinkim.com/kor/media/newsletter/3545" target="_blank" rel="noopener" title="출처: 법무법인 세종, 다크패턴 방지를 위한 온라인 인터페이스 운영 가이드라인 주요 쟁점과 대응 과제, 2026" aria-label="출처: 법무법인 세종, 다크패턴 방지를 위한 온라인 인터페이스 운영 가이드라인 주요 쟁점과 대응 과제, 2026, 새 창으로 열림">출처</a></p>
+
+      <h3>쇼핑 앱과 AI에서 살펴볼 것</h3>
+      <p>할인과 추천이 많은 화면이나 친구처럼 말하는 AI일수록, 사실을 그대로 알려 주는지 살펴봄</p>
+      <dl class="cases">
+        <div><dt>할인 전 가격</dt><dd>실제로 팔았던 값이어야 하며, 할인율을 크게 보이려고 부풀린 값을 적으면 안 됨</dd></div>
+        <div><dt>남은 시간과 수량</dt><dd>정말 끝나는 시간과 남은 수량만 적어야 하며, 끝난 뒤 똑같은 행사를 다시 시작하면 거짓말이 됨</dd></div>
+        <div><dt>광고 상품</dt><dd>돈을 받고 올린 상품은 광고라고 적어야 하며, AI가 “가장 좋은 티”라고 추천할 때도 마찬가지임</dd></div>
+        <div><dt>후기</dt><dd>상품을 받고 쓴 후기라면 그 사실을 밝히고, 나쁜 후기도 숨기지 않아야 함</dd></div>
+        <div><dt>AI의 작별 인사</dt><dd>그만하겠다는데 “벌써 가시는 거예요?”라고 붙잡지 않고, “네, 여기서 마칠게요”라고 답하면 됨</dd></div>
+        <div><dt>AI의 기억</dt><dd>대화 내용을 몰래 저장하지 않고, 무엇을 기억하는지 보여 주고 지울 수 있게 해야 함</dd></div>
+      </dl>
+
+      <h3>설득과 속임수를 가르는 네 가지 질문</h3>
+      <p>좋은 것을 권하는 설득과 속임수는 네 가지를 물으면 구분할 수 있음</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>질문</th><th>설득</th><th>속임수</th></tr></thead>
+        <tbody>
+          <tr><th>중요한 내용이 잘 보이는가</th><td>가격과 조건을 버튼 가까이에 읽기 쉬운 크기로 적음</td><td>누른 뒤에야 알 수 있거나 아주 작은 글씨로 숨겨 둠</td></tr>
+          <tr><th>거절하기 쉬운가</th><td>거절 버튼도 같은 크기와 색으로 나란히 있음</td><td>거절할 곳이 없거나 흐린 글씨라 버튼인 줄 모름</td></tr>
+          <tr><th>되돌릴 수 있는가</th><td>가입한 화면에서 몇 번만 누르면 해지할 수 있음</td><td>전화를 걸거나 여러 화면을 지나야 겨우 해지할 수 있음</td></tr>
+          <tr><th>알고 나서도 고를까</th><td>설명을 모두 들어도 필요해서 그대로 고름</td><td>미리 알았다면 고르지 않았을 것이라 속았다고 느낌</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 속았다고 느끼면 날짜가 보이게 캡처하고, 고객센터에서 해결되지 않으면 1372 소비자상담센터에 상담함</p>
+
+      <h3>속이는 화면을 고쳐 보기</h3>
+      <p>다크 패턴은 정보를 앞으로 꺼내고 선택을 똑같이 보여 주면 고칠 수 있음</p>
+      <div class="sheet wide"><div class="ba"><div><small>고치기 전</small><div class="app"><b>정말 떠나시나요?</b><p class="row2"><span>받던 혜택이 모두 사라져요</span></p><em>혜택 유지하기</em><small>그래도 해지하기</small></div></div><div><small>고친 뒤</small><div class="app"><b><i class="mk">1</i>구독을 해지할까요?</b><p class="row2"><span><i class="mk">2</i>4월 10일까지 쓸 수 있어요</span></p><div class="duo"><em class="ol">유지하기</em><em class="ol">해지하기</em></div></div></div></div><ol><li><b>하려는 일을 그대로 물음</b><p>미안하게 만드는 말 대신 무엇을 하는 화면인지 분명하게 적음</p></li><li><b>필요한 정보를 알려 줌</b><p>잃는 것만 겁주지 않고 언제까지 쓸 수 있는지 알려 줌</p></li><li><b>두 버튼을 똑같이 보여 줌</b><p>크기와 색이 같아서 원하는 쪽을 바로 누를 수 있음</p></li></ol></div>
+
+      <h3><em class="do">실습</em> 무신사에서 다크 패턴 살펴보기</h3>
+      <p>유형의 이름을 먼저 익힌 뒤, 무신사 화면에서 네 곳을 살펴보고 정직한지 판단함</p>
+      <ol class="todo n4">
+        <li><b>유형 익히기</b><p>아래 여섯 문제를 옆 사람과 함께 풀며, 5분 안에 유형의 이름을 맞혀 봄</p></li>
+        <li><b>무신사 열기</b><p><a href="https://www.musinsa.com" target="_blank" rel="noopener">무신사 웹</a>에서 “흰 티”를 검색해 첫 화면, 검색 결과, 상품 화면을 캡처함<br>로그인은 하지 않음</p></li>
+        <li><b>네 곳 살펴보기</b><p>아래 표에서 의심해 볼 화면과 같으면 “있음”, 다르면 “없음”을 적고 본 문구를 옮김</p></li>
+        <li><b>정직한지 판단하기</b><p>4.6의 네 가지 질문으로 답해 보고, 아쉬운 문구 하나를 바르게 고쳐 씀</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>무신사 캡처 3장과 “있음, 없음”을 적은 표 1개</p>
+      <p class="ex"><b>문제</b>다크 패턴이 숨어 있는 여섯 가지 상황</p>
+      <div class="quiz">
+        <details><summary>영화 표를 고를 때는 없던 수수료가 결제 직전에 더해짐</summary><p>순차공개 가격책정이며, 처음부터 모두 더한 값을 보여 주어야 함</p></details>
+        <details><summary>여행 앱에서 보험이 이미 체크되어 있음</summary><p>특정옵션의 사전선택이며, 필요한 사람이 직접 고르게 해야 함</p></details>
+        <details><summary>무료 체험이 끝난 뒤 아무 안내 없이 돈이 빠져나감</summary><p>숨은 갱신이며, 바뀌기 전에 날짜와 금액을 알려야 함</p></details>
+        <details><summary>가입은 앱에서 했는데 해지는 상담원과 통화해야 함</summary><p>취소·탈퇴 등의 방해이며, 가입한 곳에서 해지도 할 수 있어야 함</p></details>
+        <details><summary>“동의하고 계속”만 크고, 다른 방법은 흐린 글씨로 적혀 있음</summary><p>잘못된 계층구조이며, 두 선택을 똑같이 잘 보이게 해야 함</p></details>
+        <details><summary>알림을 거절했는데 앱을 켤 때마다 다시 물음</summary><p>반복간섭이며, 그만 묻기를 고를 수 있어야 함</p></details>
+      </div>
+      <p class="ex"><b>방법</b>무신사에서 살펴볼 네 곳</p>
+      <div class="scroll"><table class="four">
+        <thead><tr><th>볼 곳</th><th>찾아볼 것</th><th>정직한 화면</th><th>의심해 볼 화면</th></tr></thead>
+        <tbody>
+          <tr><th>할인율과 가격</th><td>할인 전 가격과 지금 가격</td><td>무엇에서 얼마를 깎았는지 함께 보임</td><td>할인율만 크고 할인 전 가격은 안 보임</td></tr>
+          <tr><th>행사의 남은 시간</th><td>끝나는 날짜나 시간</td><td>날짜가 분명하고 그때 정말 끝남</td><td>다시 들어가면 시간이 새로 시작함</td></tr>
+          <tr><th>추천 상품</th><td>“광고”라는 표시</td><td>돈을 받고 올린 상품을 바로 구분함</td><td>표시가 없거나 너무 흐려서 지나침</td></tr>
+          <tr><th>상품 화면의 금액</th><td>배송비와 추가되는 돈</td><td>고르기 전에 모두 더한 값을 알 수 있음</td><td>다음 화면으로 가야 금액이 늘어남</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 모두 “없음”이어도 좋은 결과이며, 한 번 본 화면만으로 일부러 속였다고 단정하지 않고 “~처럼 보임”이라고 적음</p>
+    </section>
+
+    <section id="practice">
+      <h2>무신사 뜯어보기 완성</h2>
+      <p class="lead">찾아낸 이유를 바탕으로 더 나은 화면을 제안하고, 산출물 하나로 엮음</p>
+
+      <h3>제안 화면의 예</h3>
+      <p>제안은 멋진 새 화면이 아니라, 사용자의 힘을 하나 덜어 주는 작은 변화임</p>
+      <div class="sheet wide"><div class="ba"><div><small>지금</small><div class="app"><b>사이즈 고르기</b><p class="row2"><span>M</span><span>›</span></p><p class="row2"><span>L</span><span>›</span></p><em>담기</em></div></div><div><small>제안</small><div class="app"><b>사이즈 고르기</b><p class="row2 hit"><span><i class="mk">1</i>M</span><span>가슴 104cm</span></p><p class="row2"><span><i class="mk">2</i>L</span><span>가슴 110cm</span></p><em>담기</em></div></div></div><ol><li><b>사이즈 옆에 치수를 적음</b><p>사이즈표의 숫자를 외워 오지 않아도 되므로 기억할 것이 1개에서 0개로 줄어듦</p></li><li><b>모든 사이즈에 똑같이 적음</b><p>M과 L을 같은 자리에서 비교할 수 있어 위아래로 오가지 않아도 됨</p></li></ol></div>
+      <p class="who">※ 치수가 많아지면 글자가 작아질 수 있으므로, 새로 생길 수 있는 문제도 한 줄 적어 둠</p>
+
+      <h3>산출물에 들어갈 것</h3>
+      <p>심리 법칙 주석 화면은 캡처, 주석, 제안과 고치고 싶은 점 한 줄로 이루어짐</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>들어갈 것</th><th>담을 내용</th><th>스스로 확인할 것</th></tr></thead>
+        <tbody>
+          <tr><th>캡처와 숫자</th><td>옷 고르는 화면을 순서대로 놓고, 화면마다 결정, 입력, 기억할 것의 수를 적음</td><td>이름이나 주소가 보이지 않고 가장 힘든 화면에 별표를 달았는가</td></tr>
+          <tr><th>주석 화면 1장</th><td>별표를 단 화면에 번호 3개를 달고, 번호마다 근거를 한 문장씩 적음</td><td>법칙의 이름이 있고, 본 사실과 짐작을 나눠 적었는가</td></tr>
+          <tr><th>제안 화면 1장</th><td>하나만 바꾼 화면과 바꾼 이유, AI에게 도움받은 부분을 적음</td><td>무엇이 몇 개에서 몇 개로 줄었는지 숫자로 적었는가</td></tr>
+          <tr><th>고치고 싶은 점 한 줄</th><td>무신사에서 가장 불편했던 점을 한 문장으로 적어 둠</td><td>누가, 언제, 왜 불편한지 알 수 있는가</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3><em class="do">실습</em> 제안 화면을 그려 제출하기</h3>
+      <p>별표를 단 화면에서 하나만 바꾼 화면을 그리고, PDF 하나로 묶어 올림</p>
+      <ol class="todo n4">
+        <li><b>하나만 바꿔 그리기</b><p>캡처를 복제해 옆에 두고, 바꿀 곳만 네모로 덮은 뒤 새 글자와 버튼을 올림</p></li>
+        <li><b>AI에게 확인받기</b><p>캡처와 주석을 주고 “법칙을 잘못 쓴 곳을 찾아 줘”라고 부탁한 뒤, 맞는지 직접 판단함</p></li>
+        <li><b>PDF로 저장하기</b><p>피그마에서 PDF로 내보내고 이름을 “2주차_학번”으로 바꿈<br>본인 이름은 반드시 뺌</p></li>
+        <li><b>폴더에 올리기</b><p><a href="https://drive.google.com/drive/folders/1J6wH6OR6XzlH_v6Bt0gXNRyWyxAuQ6sJ" target="_blank" rel="noopener">제출 폴더</a>에서 2주차를 열고 파일을 올린 뒤, 한 번 열어 봄</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>2주차 폴더에 올린 PDF 1개</p>
+      <p class="who">※ 매주 적은 한 줄은 7주차에 다시 기획할 서비스를 선정할 때 꺼내 봄</p>
+    </section>
+
+    <section id="wrapup" class="panel">
+      <h2>정리</h2>
+      <ol class="cards">
+        <li><b>화면은 왜 불편해지는가</b><p>한 번에 읽고, 고르고, 기억할 것이<br>머리가 다룰 수 있는 양을 넘기 때문임</p><div class="tags"><span>#인지 부하</span><span>#기억의 한계</span><span>#묶기</span></div></li>
+        <li><b>세 법칙은 무엇을 말하는가</b><p>고를 것은 적게, 누를 것은 크고 가깝게<br>쓰는 방법은 익숙하게 만들라고 말함</p><div class="tags"><span>#힉스</span><span>#피츠</span><span>#제이콥</span></div></li>
+        <li><b>설득과 속임수는 무엇이 다른가</b><p>중요한 내용이 잘 보이고<br>거절하고 되돌리기 쉬우면 설득임</p><div class="tags"><span>#다크 패턴</span><span>#정직한 화면</span><span>#선택권</span></div></li>
+      </ol>
+    </section>
+
+    <div class="comment">
+      <p class="refs">※ 참고 자료: <a href="https://lawsofux.com/hicks-law/" target="_blank" rel="noopener">Laws of UX</a>, <a href="https://www.nngroup.com/articles/minimize-cognitive-load/" target="_blank" rel="noopener">Nielsen Norman Group</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034" target="_blank" rel="noopener">코완(2010)</a>, <a href="https://support.google.com/accessibility/android/answer/7101858" target="_blank" rel="noopener">Google 접근성 도움말</a>, <a href="https://blog.mozilla.org/en/internet-culture/deceptive-design-patterns/" target="_blank" rel="noopener">Mozilla</a>, <a href="https://news.seoul.go.kr/economy/archives/566114" target="_blank" rel="noopener">서울특별시</a></p>
+    </div>
+
+    <nav class="next" aria-label="이전 다음 강의">
+      <a href="week01.html"><span>이전 강의</span>1주차 · OT와 UIUX 기본기</a>
+      <a href="week03.html"><span>다음 강의</span>3주차 · 사용자 조사와 문제 정의</a>
+    </nav>
+  </main>
+</div>
+
+<!-- 아젠다: 오른쪽 아이콘을 누르면 목차가 레이어로 열림 -->
+<nav class="toc" id="tocBox" aria-label="2주차 아젠다">
+  <div class="toc-layer" id="tocLayer" hidden>
+    <p>2주차 아젠다</p>
+    <ol id="toc">
+      <li><a href="#why">사용자 심리로 화면 읽기</a></li>
+      <li><a href="#load">인지 부하와 기억의 한계</a></li>
+      <li><a href="#laws">힉스, 피츠, 제이콥의 법칙</a></li>
+      <li><a href="#dark">사용자를 속이는 다크 패턴</a></li>
+      <li><a href="#practice">무신사 뜯어보기 완성</a></li>
+      <li><a href="#wrapup">정리</a></li>
+    </ol>
+  </div>
+  <button class="toc-btn" id="tocBtn" type="button" aria-expanded="false" aria-controls="tocLayer"></button>
+</nav>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="school"><img src="../images/logo.png" alt="">동양미래대학교</p>
+    <p>COPYRIGHT (C) 2026 KIM HEE JEONG ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<script src="../js/agenda-data.js"></script>
+<script src="../js/lecture.js"></script>
+<script src="../js/top.js"></script>
+</body>
+</html>

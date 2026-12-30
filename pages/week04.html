@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4주차 정보구조와 탐색 | UIUX 기획</title>
+<meta name="description" content="2027년 1학기 UIUX 기획 4주차 강의교안. 정보구조와 메뉴 트리, 분류와 이름 짓기, 검색과 필터, AI가 읽기 쉬운 구조를 배우고 쿠팡의 메뉴를 다시 그린다">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/lecture.css">
+</head>
+<body class="lecture" data-week="4">
+
+<div class="gnb">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><b>UIUX 기획</b> 2027년 1학기</a>
+    <nav aria-label="주차 이동">
+      <a class="home" href="../index.html">전체</a>
+      <ol id="gnb"></ol>
+    </nav>
+  </div>
+</div>
+
+<header class="top">
+  <img class="top-img" src="../images/thumbs/w04.png" alt="">
+  <div class="wrap">
+    <h1><span class="top-no">4주차</span> 정보구조와 탐색</h1>
+    <p class="lede">매일 쓰는 쇼핑 앱의 메뉴를 펼쳐, 물건이 왜 그 자리에 있는지 거꾸로 읽어 본다</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <main class="doc">
+
+    <p class="aim"><b>학습 목표 :</b> 쿠팡의 전체 메뉴를 거꾸로 그려 보고, 무엇을 왜 그렇게 묶고 이름 붙였는지 설명함</p>
+
+    <section id="ia">
+      <h2>정보구조와 메뉴 트리</h2>
+      <p class="lead">앱의 메뉴를 층과 묶음으로 펼쳐 보고, 그 자리에 놓인 까닭을 읽는 눈을 기름</p>
+
+      <h3>정보구조란</h3>
+      <p>정보구조(IA, Information Architecture)는 정보를 묶고, 이름 붙이고, 찾아가게 하는 뼈대임</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>마트에서 하는 일</th><th>앱에서 하는 일</th><th>잘못되면 생기는 일</th></tr></thead>
+        <tbody>
+          <tr><th>비슷한 물건을 한곳에 모음</th><td><b>묶기</b> 우유, 치즈, 버터를 “유제품”이라는 메뉴 하나에 넣음</td><td>치즈는 있는데 버터는 다른 메뉴에 있어 두 번 찾아야 함</td></tr>
+          <tr><th>통로마다 표지판을 붙임</th><td><b>이름 짓기</b> 메뉴 이름만 보고 안에 무엇이 있을지 짐작하게 함</td><td>“라이프 셀렉션”처럼 뜻이 넓은 이름은 눌러 봐야만 알 수 있음</td></tr>
+          <tr><th>다음 통로로 가는 길을 둠</th><td><b>오가기</b> 위 메뉴와 옆 메뉴로 언제든 옮겨 갈 수 있게 함</td><td>잘못 들어오면 처음 화면으로 돌아가 다시 시작해야 함</td></tr>
+          <tr><th>직원에게 위치를 물어봄</th><td><b>찾기</b> 검색창에 원하는 말을 적으면 바로 데려다 줌</td><td>파는 물건인데도 말이 조금 달라서 “결과 없음”이 나옴</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>정보구조와 사용자 흐름의 차이</h3>
+      <p>정보구조는 무엇이 어디에 있는지를, 사용자 흐름은 어떤 순서로 지나가는지를 정함</p>
+      <ul class="gulf">
+        <li><h4>정보구조<span>Information Architecture</span></h4><p>“물티슈는 어디에 있을까”</p>
+          <ul class="mtree"><li><span>전체 메뉴</span><ul><li><span>생활용품</span><ul><li><span>물티슈</span></li><li><span>세제</span></li></ul></li><li><span>식품</span><ul><li><span>간식</span></li></ul></li></ul></li></ul>
+          <p>건물의 층별 안내판처럼, 아무도 움직이지 않아도 늘 같은 자리에 있음</p></li>
+        <li><h4>사용자 흐름<span>User Flow</span></h4><p>“물티슈를 사려면 무엇을 차례로 할까”</p>
+          <div class="app"><b>물티슈 사기</b><p class="row2"><span>1. 물티슈를 검색함</span></p><p class="row2"><span>2. 상품을 고름</span></p><p class="row2"><span>3. 장바구니에 담음</span></p><p class="row2"><span>4. 주문함</span></p></div>
+          <p>건물 안을 걷는 길처럼, 사람과 목적에 따라 지나가는 순서가 달라짐</p></li>
+      </ul>
+      <p class="who">※ 이번 주에는 정보구조를 그리고, 다음 주에는 그 위를 지나가는 사용자 흐름을 그림</p>
+
+      <h3>메뉴 트리 읽는 법</h3>
+      <p>메뉴 트리(Menu Tree)는 전체 메뉴를 위아래 관계로 펼쳐, 앱의 구조를 한눈에 보게 함</p>
+      <div class="sheet tall"><ul class="mtree"><li><span>쇼핑 앱</span><small>1층</small><ul><li><span>식품</span><small>2층</small><ul><li><span>과일</span><small>3층</small></li><li><span>간식</span><small>3층</small><ul><li><span>과자</span><small>4층</small></li></ul></li></ul></li><li><span>생활용품</span><small>2층</small><ul><li><span>세제</span><small>3층</small></li><li><span>휴지</span><small>3층</small></li></ul></li><li><span>가전</span><small>2층</small></li></ul></li></ul><ol>
+        <li><b>깊이를 셈</b><p>맨 위에서 원하는 곳까지 몇 층을 내려가는지 세며, 과자는 네 번째 층에 있음</p></li>
+        <li><b>너비를 셈</b><p>같은 층에 메뉴가 몇 개 나란히 있는지 세며, 여기서는 두 번째 층에 세 개가 있음</p></li>
+        <li><b>같은 층끼리 비교함</b><p>“식품”과 “가전” 사이에 “오늘의 특가”가 끼어 있으면 묶은 기준이 섞인 것임</p></li>
+        <li><b>자리의 까닭을 물음</b><p>왜 이것이 맨 앞에 있는지, 왜 여기에 묶였는지 물으면 서비스가 중요하게 여기는 것이 보임</p></li>
+      </ol></div>
+
+      <h3>넓은 구조와 깊은 구조</h3>
+      <p>메뉴를 옆으로 늘리면 고르기가 어렵고, 아래로 늘리면 찾아가는 길이 길어짐</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>구분</th><th>넓은 구조</th><th>깊은 구조</th></tr></thead>
+        <tbody>
+          <tr><th>모양</th><td>한 층에 메뉴를 많이 늘어놓고, 아래로는 조금만 내려감</td><td>한 층에 메뉴를 몇 개만 두고, 아래로 여러 번 내려감</td></tr>
+          <tr><th>편한 점</th><td>한 번에 전체가 보이고, 한두 번만 누르면 도착함</td><td>볼 것이 적어서 무엇을 누를지 빨리 정할 수 있음</td></tr>
+          <tr><th>힘든 점</th><td>스무 개를 모두 읽어야 하므로 고르는 시간이 길어짐</td><td>중간에 한 번 잘못 고르면 되돌아와 다시 내려가야 함</td></tr>
+          <tr><th>어울리는 곳</th><td>무엇이 있는지 둘러보게 하고 싶은 쇼핑 앱의 첫 메뉴</td><td>정해진 하나를 찾아가는 설정 화면이나 고객센터</td></tr>
+        </tbody>
+      </table></div>
+      <p class="key">층수를 줄이는 것보다, 누를 때마다 “맞게 가고 있다”고 느끼게 하는 것이 더 중요함</p>
+
+      <h3>길을 알려 주는 장치</h3>
+      <p>사용자는 지금 어디에 있고, 어디로 갈 수 있고, 어떻게 돌아가는지 늘 알아야 함</p>
+      <dl class="cases">
+        <div><dt>탭 바</dt><dd>화면 아래에 늘 있는 큰 메뉴이며, 어느 화면에 있어도 홈, 검색, 내 정보로 한 번에 옮겨 갈 수 있음</dd></div>
+        <div><dt>현재 위치 표시</dt><dd>“식품 › 과일 › 사과”처럼 지나온 길을 적어 두어, 한 층 위로 바로 돌아갈 수 있게 함</dd></div>
+        <div><dt>제목과 색</dt><dd>누른 메뉴의 이름이 화면 제목으로 다시 나오고 색이 바뀌어, 맞게 들어왔는지 확인할 수 있음</dd></div>
+        <div><dt>지름길</dt><dd>“자주 산 상품”이나 “최근 본 상품”처럼, 층을 하나씩 내려가지 않고 바로 가는 길을 따로 둠</dd></div>
+      </dl>
+
+      <h3>같은 상품으로 가는 여러 길</h3>
+      <p>사람마다 찾는 방법이 다르므로, 중요한 곳에는 길을 두 개 이상 만들어 둠</p>
+      <ul class="dots w5">
+        <li><b>메뉴</b> 무엇이 있는지 모르거나 구경하고 싶은 사람은 분류를 따라 내려감</li>
+        <li><b>검색</b> 이름을 정확히 아는 사람은 검색창에 바로 적음</li>
+        <li><b>추천</b> 정하지 못한 사람은 많이 팔린 것이나 함께 산 것을 보고 고름</li>
+        <li><b>다시 사기</b> 늘 사던 것을 사는 사람은 주문 내역에서 바로 담음</li>
+      </ul>
+
+      <h3><em class="do">실습</em> 쿠팡의 메뉴 트리 그리기</h3>
+      <p>전체 메뉴를 열어 한 갈래만 깊이 따라 내려가며, 지금의 구조를 피그마에 옮김</p>
+      <p class="out own"><b>내 과제</b>예시는 “생활용품”이므로, “식품”, “주방용품”, “반려동물용품” 가운데 하나를 골라 끝까지 그 갈래로 함</p>
+      <ol class="todo n4">
+        <li><b>전체 메뉴 열기</b><p>컴퓨터에서 <a href="https://www.coupang.com" target="_blank" rel="noopener">쿠팡</a>을 열고 왼쪽 위 “카테고리”에 마우스를 올림<br>누르지 않아도 큰 메뉴가 펼쳐짐</p></li>
+        <li><b>한 갈래 따라가기</b><p>큰 메뉴 하나에 마우스를 올려 오른쪽에 열리는 이름을 다섯 개까지 적음<br>그 가운데 두 개는 한 층 더 내려감</p></li>
+        <li><b>피그마에 그리기</b><p>R을 눌러 네모를 그리고 T를 눌러 이름을 적은 뒤, L로 위아래를 이음<br>같은 층의 네모는 같은 높이에 둠</p></li>
+        <li><b>이상한 곳 표시하기</b><p>기준이 섞인 곳, 이름만으로 뜻을 모르는 곳, 비슷한 이름이 두 번 나오는 곳에 별표를 붙이고 까닭을 적음</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>직접 캡처한 메뉴 1장, 현재 메뉴 트리 1장, 예시와 다르게 본 점 한 줄</p>
+      <p class="out figma"><b><img src="../images/icons/figma.svg" alt="">피그마</b><a href="https://figma.new" target="_blank" rel="noopener">새 피그마 파일 만들기</a><a href="https://help.figma.com/hc/ko/articles/360040450133" target="_blank" rel="noopener">네모와 선 그리기</a></p>
+      <p class="ex"><b>방법</b>쿠팡 웹에서 메뉴가 열리는 순서</p>
+      <div class="sheet wide"><div class="ba"><div><small>1층</small><div class="app"><b><i class="mk">1</i>카테고리</b><p class="row2"><span>식품</span></p><p class="row2"><span>주방용품</span></p><p class="row2 hit"><span><i class="mk">2</i>생활용품</span><span>›</span></p><p class="row2"><span>반려동물용품</span></p></div></div><div><small>2층</small><div class="app"><b>생활용품</b><p class="row2"><span>신상관</span></p><p class="row2"><span>바디/세안</span></p><p class="row2 hit"><span><i class="mk">3</i>화장지/물티슈</span><span>›</span></p><p class="row2"><span><i class="mk">4</i>더보기</span></p></div></div></div><ol><li><b>카테고리에 마우스를 올림</b><p>로그인하지 않아도 “패션의류/잡화”부터 “헬스/건강식품”까지 큰 메뉴가 나옴</p></li><li><b>큰 메뉴에 마우스를 올림</b><p>오른쪽에 두 번째 층이 열리며, 옆으로 옮길 때 마우스가 다른 메뉴를 지나면 바뀜</p></li><li><b>화살표가 있는 메뉴로 내려감</b><p>이름 옆에 작은 화살표가 보이면 세 번째 층이 더 있다는 뜻임</p></li><li><b>나머지는 더보기에 있음</b><p>다 옮기지 않고, 눈에 먼저 보이는 이름만 적음</p></li></ol></div>
+      <p class="ex"><b>예시</b>생활용품 갈래에서 이상한 곳을 찾은 모습</p>
+      <div class="sheet tall"><ul class="mtree"><li><span>쿠팡 카테고리</span><ul><li><span>생활용품</span><ul><li><span>신상관</span><small>★ 1</small></li><li><span>바디/세안</span></li><li><span>화장지/물티슈</span><small>★ 2</small><ul><li><span>화장지</span></li><li><span>물티슈/비데티슈</span></li><li><span>키친타올</span></li></ul></li><li><span><i class="q">네 번째 이름</i></span></li><li><span><i class="q">다섯 번째 이름</i></span></li></ul></li></ul></li></ul><ol>
+        <li><b>신상관: 기준이 섞임</b><p>다른 이름은 모두 물건의 종류인데, 여기만 “새로 나온 때”를 기준으로 묶음</p></li>
+        <li><b>화장지/물티슈: 두 곳에서 찾게 됨</b><p>강아지 물티슈는 여기인지 “반려동물용품”의 “강아지 용품”인지 눌러 보아야 앎</p></li>
+        <li><b>내 갈래에서 찾은 곳</b><p><i class="q">뜻을 모르는 이름이나 비슷한 이름이 어디에 있고, 왜 헷갈리는지</i></p></li>
+      </ol></div>
+      <p class="who">※ 2026년 12월 쿠팡 웹에서 본 이름이며, 메뉴는 자주 바뀌므로 수업 날 직접 본 이름으로 그림</p>
+    </section>
+
+    <section id="label">
+      <h2>묶고 이름 짓기</h2>
+      <p class="lead">사용자의 머릿속 분류에 맞춰 정보를 묶고, 보자마자 알아듣는 이름을 붙임</p>
+
+      <h3>정보를 묶는 다섯 가지 기준</h3>
+      <p>아무리 많은 정보도 묶는 기준은 위치, 가나다, 시간, 종류, 크기 순서의 다섯 가지로 모임</p>
+      <div class="scroll"><table class="four">
+        <thead><tr><th>기준</th><th>묶는 방법</th><th>우리가 만나는 예</th><th>어울리는 때</th></tr></thead>
+        <tbody>
+          <tr><th>위치(Location)</th><td>어디에 있는지로 묶음</td><td>지도 앱의 가까운 가게, 지역별 날씨</td><td>장소가 가장 중요한 정보일 때</td></tr>
+          <tr><th>가나다(Alphabet)</th><td>이름의 글자 순서로 늘어놓음</td><td>연락처, 브랜드 목록, 사전</td><td>찾는 이름을 정확히 알 때</td></tr>
+          <tr><th>시간(Time)</th><td>일어난 때나 걸리는 때로 묶음</td><td>주문 내역, 사진첩, 내일 도착 상품</td><td>최근 것이나 급한 것을 찾을 때</td></tr>
+          <tr><th>종류(Category)</th><td>성질이 비슷한 것끼리 묶음</td><td>식품, 가전, 패션 같은 쇼핑 메뉴</td><td>무엇이 있는지 둘러볼 때</td></tr>
+          <tr><th>순서(Hierarchy)</th><td>크기, 가격, 인기의 차례로 놓음</td><td>낮은 가격순, 별점 높은 순</td><td>여러 개를 비교해서 고를 때</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 정보를 디자인하는 방법을 연구한 리처드 솔 워먼(Richard Saul Wurman)이 정리했으며, 앞 글자를 따서 LATCH라고 부름</p>
+
+      <h3>기준이 섞이면 생기는 일</h3>
+      <p>한 층에서는 한 가지 기준만 써야, 사용자가 다음에 어디를 볼지 짐작할 수 있음</p>
+      <div class="sheet wide"><div class="ba"><div><small>섞임</small><div class="app"><b>메뉴</b><p class="row2"><span>과일</span></p><p class="row2"><span><i class="mk">1</i>당일 도착</span><span></span></p><p class="row2"><span><i class="mk">2</i>선물용</span><span></span></p><p class="row2"><span>채소</span></p></div></div><div><small>한 기준</small><div class="app"><b>메뉴</b><p class="row2"><span>과일</span></p><p class="row2"><span>채소</span></p><p class="row2"><span>정육</span></p><p class="row2"><span>유제품</span></p></div></div></div><ol><li><b>종류 사이에 시간이 끼어 있음</b><p>내일 받을 사과를 사려면 “과일”과 “당일 도착” 가운데 어디를 눌러야 할지 알 수 없음</p></li><li><b>종류 사이에 목적이 끼어 있음</b><p>선물용 과일이 양쪽에 다 있는지, 한쪽에만 있는지 눌러 보기 전에는 모름</p></li><li><b>다른 기준은 필터로 옮김</b><p>도착하는 날과 선물 포장은 메뉴에서 빼고, 과일을 고른 뒤에 조건으로 정하게 함</p></li></ol></div>
+
+      <h3>어디에 넣을지 애매한 것</h3>
+      <p>하나의 정답을 찾기보다, 사용자가 먼저 찾아갈 만한 곳에 두고 다른 곳에도 길을 냄</p>
+      <dl class="cases">
+        <div><dt>토마토</dt><dd>과일로도 채소로도 찾으므로, 한쪽에 두고 다른 쪽에서도 보이게 하면 어디로 들어와도 만날 수 있음</dd></div>
+        <div><dt>반려동물 물티슈</dt><dd>“생활용품”보다 “반려동물”을 먼저 떠올리므로, 물건의 종류보다 쓰는 상황을 앞세워 묶음</dd></div>
+        <div><dt>전기 주전자</dt><dd>“주방용품”과 “가전” 양쪽에서 찾으므로, 사람들이 실제로 어느 쪽을 누르는지 살펴보고 정함</dd></div>
+        <div><dt>기타</dt><dd>어디에도 못 넣은 것을 “기타”에 모으면 아무도 열어 보지 않으므로, 열 개가 넘으면 새 묶음을 만듦</dd></div>
+      </dl>
+
+      <h3>알아듣는 이름 짓기</h3>
+      <p>메뉴 이름은 멋있는 말보다, 사용자가 이미 쓰고 있는 말이 좋음</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>아쉬운 이름</th><th>헷갈리는 까닭</th><th>고친 이름</th></tr></thead>
+        <tbody>
+          <tr><th>라이프</th><td>생활용품인지 취미인지 보험인지 알 수 없을 만큼 뜻이 넓음</td><td>“생활용품”처럼 안에 든 물건이 바로 떠오르는 말로 바꿈</td></tr>
+          <tr><th>SCM 배송</th><td>회사 안에서만 쓰는 말이라 사용자는 뜻을 짐작할 수 없음</td><td>“내일 도착”처럼 사용자가 얻는 결과로 바꿈</td></tr>
+          <tr><th>혜택, 쿠폰, 이벤트</th><td>셋의 차이를 몰라 쿠폰 하나를 찾으려고 모두 눌러 봐야 함</td><td>“할인 쿠폰” 하나로 합치고 행사는 그 안에서 나눔</td></tr>
+          <tr><th>마이 스페이스</th><td>주문 내역이 있는지, 꾸미는 곳인지 이름만 보고 모름</td><td>“내 정보”나 “주문 내역”처럼 하려는 일을 그대로 적음</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>사용자에게 직접 묶어 보게 하기</h3>
+      <p>카드 소팅(Card Sorting)은 이름을 적은 카드를 사용자가 스스로 묶게 해, 머릿속 분류를 알아보는 방법임</p>
+      <div class="board ">
+        <div><b>요리할 때</b><p>프라이팬</p><p>식용유</p><p>키친타월</p></div>
+        <div><b>청소할 때</b><p>주방 세제</p><p>물티슈</p><p>고무장갑</p></div>
+        <div><b>간단히 먹을 때</b><p>컵라면</p><p>즉석밥</p><p>생수</p></div>
+      </div>
+      <ul class="dots w5">
+        <li><b>열린 방식</b> 묶음의 이름까지 사용자가 정하게 해, 우리가 생각하지 못한 분류와 말을 찾아냄</li>
+        <li><b>닫힌 방식</b> 정해 둔 묶음에 카드를 넣게 해, 지금의 메뉴가 사용자의 생각과 맞는지 확인함</li>
+        <li><b>살펴볼 것</b> 여러 사람이 같은 곳에 넣은 카드보다, 저마다 다른 곳에 넣은 카드가 고칠 거리임</li>
+      </ul>
+      <p class="who">※ 실제로 할 때는 카드 30–50장, 15명 이상을 권하며, 수업에서는 카드 15장으로 방법만 익힘</p>
+
+      <h3>메뉴만 보고 찾아가게 하기</h3>
+      <p>트리 테스트(Tree Testing)는 그림과 색을 빼고 메뉴 이름만 보여 주어, 구조가 통하는지 확인하는 방법임</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>하는 일</th><th>묻는 말의 예</th><th>알 수 있는 것</th></tr></thead>
+        <tbody>
+          <tr><th>찾을 물건을 말해 줌</th><td>“강아지 발을 닦을 물티슈를 찾아 주세요”</td><td>메뉴 이름에 있는 말을 쓰면 답을 알려 주는 셈이 됨</td></tr>
+          <tr><th>첫 번째로 누른 곳을 봄</th><td>“가장 먼저 어디를 눌러 볼 건가요?”</td><td>첫 선택이 빗나가면 묶음이나 이름이 생각과 다른 것임</td></tr>
+          <tr><th>되돌아온 횟수를 셈</th><td>“여기에 없으면 다음에는 어디로 갈까요?”</td><td>여러 번 되돌아오면 비슷한 이름의 메뉴가 둘 이상 있는 것임</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3><em class="do">실습</em> 카드 15장 다시 묶기</h3>
+      <p>쿠팡에서 찾은 상품 이름을 카드로 만들어 짝에게 묶게 하고, 지금의 메뉴와 비교함</p>
+      <p class="out own"><b>내 과제</b>앞 실습에서 고른 내 갈래의 상품으로 카드 15장을 만들며, 예시에 나온 상품은 쓰지 않음</p>
+      <ol class="todo n4">
+        <li><b>카드 만들기</b><p>별표를 붙인 곳에 있는 상품 15개를 골라 “화장지”처럼 종류만 적음<br>피그마에서 네모 하나를 만들고 Ctrl과 D(맥은 Cmd와 D)로 복제함</p></li>
+        <li><b>짝이 묶기</b><p>카드를 뒤섞어 놓고, 말을 걸지 않은 채 5분 동안 끌어서 묶게 함<br>끝나면 묶음마다 이름을 지어 달라고 함</p></li>
+        <li><b>까닭 묻기</b><p>오래 망설인 카드 두 장을 골라 “왜 여기에 넣었어요?”라고 묻고 답을 그대로 적음</p></li>
+        <li><b>비교하기</b><p>쿠팡 메뉴를 다시 열어 다르게 묶인 카드 두 장을 찾고, 어느 쪽이 찾기 쉬운지 의견을 나눔</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>짝이 묶은 결과 1장, 쿠팡과 다른 점 2개, 예시와 다르게 본 점 한 줄</p>
+      <p class="out figma"><b><img src="../images/icons/figma.svg" alt="">피그마</b><a href="https://www.figma.com/files/recent" target="_blank" rel="noopener">내 피그마 파일 열기</a><a href="https://help.figma.com/hc/ko/articles/360040450133" target="_blank" rel="noopener">네모와 선 그리기</a></p>
+      <p class="ex"><b>예시</b>생활용품 카드에서 두 묶음까지 나온 모습</p>
+      <div class="board ">
+        <div><b>닦고 치울 때</b><p>물티슈</p><p>화장지</p><p>키친타올</p><p>고무장갑</p></div>
+        <div><b>강아지 키울 때</b><p>강아지 물티슈 ★</p><p>강아지 간식</p><p>배변 패드</p></div>
+        <div><b><i class="q">짝이 지은 이름</i></b><p><i class="q">내 갈래의 상품</i></p></div>
+        <div><b><i class="q">짝이 지은 이름</i></b><p><i class="q">내 갈래의 상품</i></p></div>
+      </div>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>다르게 묶인 카드</th><th>쿠팡에서 찾은 곳</th><th>짝이 묶은 곳과 까닭</th></tr></thead>
+        <tbody>
+          <tr><th>강아지 물티슈</th><td>생활용품 › 화장지/물티슈부터 찾아봄</td><td>“물티슈가 아니라 강아지를 먼저 떠올려요”</td></tr>
+          <tr><th><i class="q">내 카드 가운데 하나</i></th><td><i class="q">쿠팡 메뉴를 다시 열어 찾은 자리</i></td><td><i class="q">짝에게 직접 들은 말 그대로</i></td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 한 사람의 결과이므로 “모두 이렇게 생각함”이 아니라 “이렇게 찾는 사람도 있음”이라고 적음</p>
+    </section>
+
+    <section id="find">
+      <h2>검색과 필터로 찾기</h2>
+      <p class="lead">메뉴로 둘러보는 사람과 검색으로 바로 가는 사람이 모두 원하는 곳에 닿게 함</p>
+
+      <h3>찾는 사람의 세 가지 마음</h3>
+      <p>무엇을 찾는지 얼마나 아느냐에 따라 필요한 화면이 달라짐</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>마음</th><th>사용자의 말</th><th>도와주는 화면</th></tr></thead>
+        <tbody>
+          <tr><th>정확히 앎</th><td>“늘 쓰던 그 세제를 다시 살래”</td><td>이름을 적으면 바로 나오는 검색창과 지난 주문 내역</td></tr>
+          <tr><th>대충 앎</th><td>“여름에 덮을 얇은 이불이 필요해”</td><td>두께, 소재, 크기로 좁혀 가는 필터와 비교하기 쉬운 목록</td></tr>
+          <tr><th>잘 모름</th><td>“집들이 선물로 뭐가 좋을까”</td><td>가격대별 추천, 많이 고른 선물, 말로 물어보는 AI</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>검색창이 도와주는 일</h3>
+      <p>사용자는 틀리게 적고, 짧게 적고, 다른 말로 적으므로 검색이 그 차이를 메워 줌</p>
+      <div class="sheet "><div class="app"><b><i class="mk">1</i>물티쓔</b><p class="row2 hit"><span><i class="mk">2</i>물티슈로 찾았어요</span><span></span></p><p class="row2"><span><i class="mk">3</i>물티슈 휴대용</span><span>›</span></p><p class="row2"><span>물티슈 아기</span><span>›</span></p><p class="row2"><span><i class="mk">4</i>생활용품에서 보기</span><span>›</span></p></div><ol><li><b>틀린 글자를 고쳐 줌</b><p>잘못 적어도 “결과 없음”으로 끝내지 않고 가장 가까운 말로 찾아 줌</p></li><li><b>바꾼 사실을 알려 줌</b><p>몰래 바꾸지 않고 무엇으로 찾았는지 적어, 사용자가 다시 바꿀 수 있게 함</p></li><li><b>이어질 말을 보여 줌</b><p>다 적지 않아도 고를 수 있고, 무엇으로 좁힐 수 있는지도 알게 됨</p></li><li><b>메뉴로 가는 길도 보여 줌</b><p>검색하다가 둘러보고 싶어진 사람이 알맞은 분류로 바로 옮겨 갈 수 있음</p></li></ol></div>
+
+      <h3>필터와 정렬의 차이</h3>
+      <p>필터는 조건에 안 맞는 것을 빼고, 정렬은 남은 것의 순서를 바꿈</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>구분</th><th>필터(Filter)</th><th>정렬(Sort)</th></tr></thead>
+        <tbody>
+          <tr><th>하는 일</th><td>조건에 맞는 것만 남겨 개수를 줄임</td><td>개수는 그대로 두고 보여 주는 차례만 바꿈</td></tr>
+          <tr><th>쓰는 말</th><td>“3만 원 이하”, “무료 배송”, “흰색”</td><td>“낮은 가격순”, “후기 많은 순”, “최신순”</td></tr>
+          <tr><th>조심할 것</th><td>고른 조건이 계속 보이고, 하나씩 지울 수 있어야 함</td><td>“추천순”은 기준을 알 수 없으므로 무엇을 뜻하는지 알려 줌</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>좋은 필터의 조건</h3>
+      <p>필터가 많다고 좋은 것이 아니라, 고르는 데 실제로 쓰는 조건이 먼저 나와야 함</p>
+      <ul class="dots w6">
+        <li><b>상품에 맞춤</b> 이불에는 두께와 크기를, 이어폰에는 무선과 소음 차단을 보여 주어 쓸모없는 조건을 읽지 않게 함</li>
+        <li><b>개수 표시</b> 누르기 전에 “무료 배송 24개”처럼 남을 수를 알려 주어, 고르고 나서 실망하지 않게 함</li>
+        <li><b>여러 개 선택</b> 흰색과 회색을 함께 고를 수 있게 해, 같은 일을 두 번 하지 않게 함</li>
+        <li><b>한 번에 지움</b> 조건을 모두 지우는 버튼을 두어, 막혔을 때 처음부터 다시 좁혀 갈 수 있게 함</li>
+      </ul>
+
+      <h3>결과가 없을 때의 화면</h3>
+      <p>“결과가 없습니다”에서 끝나면 사용자는 앱을 떠나므로, 다음에 할 일을 알려 줌</p>
+      <div class="sheet wide"><div class="ba"><div><small>아쉬움</small><div class="app"><b>검색 결과 없음</b><small>결과가 없습니다</small></div></div><div><small>나아짐</small><div class="app"><b><i class="mk">1</i>“초경량 겨울 이불”은 없어요</b><p class="row2 hit"><span><i class="mk">2</i>겨울 이불</span><span>38개</span></p><p class="row2"><span><i class="mk">3</i>“초경량” 빼기</span><span>다시 찾기</span></p></div></div></div><ol><li><b>찾은 말을 그대로 보여 줌</b><p>잘못 적은 글자가 있는지 사용자가 스스로 알아차릴 수 있음</p></li><li><b>가까운 결과를 보여 줌</b><p>조건 하나를 뺐을 때 남는 상품을 알려 주어 포기하지 않게 함</p></li><li><b>바로 고칠 수 있게 함</b><p>처음부터 다시 적지 않고, 막힌 조건만 빼고 이어서 찾게 함</p></li></ol></div>
+
+      <h3><em class="do">실습</em> 같은 상품을 두 길로 찾기</h3>
+      <p>쿠팡에서 상품 세 개를 메뉴와 검색으로 각각 찾아보고, 어느 길이 짧은지 숫자로 비교함</p>
+      <p class="out own"><b>내 과제</b>예시는 얇은 이불이므로, 다른 상품 세 개를 스스로 정하고 하나는 내 갈래에서 고름</p>
+      <ol class="todo n4">
+        <li><b>찾을 것 정하기</b><p>“이름을 아는 것”, “대충 아는 것”, “어디에 있을지 애매한 것”을 하나씩 정함<br>최근에 사고 싶었던 물건이면 더 좋음</p></li>
+        <li><b>메뉴로 찾기</b><p>쿠팡 첫 화면에서 시작해, 카테고리만 써서 상품 목록이 나올 때까지 내려감<br>누른 횟수와 되돌아온 횟수를 셈</p></li>
+        <li><b>검색으로 찾기</b><p>첫 화면으로 돌아가 떠오르는 말 그대로 검색하고, 말을 바꾼 횟수도 셈<br>대충 아는 것은 네이버 AI탭에도 물어봄</p></li>
+        <li><b>막힌 곳 적기</b><p>더 오래 걸린 길에서 멈춘 화면을 캡처하고, 까닭이 묶음인지 이름인지 검색인지 적음</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>상품 3개의 경로 비교표, 막힌 화면 캡처 1장, 예시와 다르게 본 점 한 줄</p>
+      <p class="out figma"><b><img src="../images/icons/figma.svg" alt="">피그마</b><a href="https://www.figma.com/files/recent" target="_blank" rel="noopener">내 피그마 파일 열기</a><a href="https://help.figma.com/hc/ko/articles/360040028034" target="_blank" rel="noopener">캡처 이미지 넣기</a></p>
+      <p class="ex"><b>방법</b>횟수를 똑같이 세는 기준</p>
+      <ul class="dots">
+        <li><b>누름</b> 메뉴, 검색 버튼, 필터를 누를 때마다 1번으로 세고, 마우스를 올리기만 한 것은 세지 않음</li>
+        <li><b>되돌아옴</b> 뒤로 가기를 누르거나 다른 큰 메뉴로 옮겨 가면 1번으로 셈</li>
+        <li><b>끝</b> 찾던 상품이 목록 첫 화면에 세 개 이상 보이면 다 찾은 것으로 봄</li>
+      </ul>
+      <p class="ex"><b>예시</b>대충 아는 상품 하나를 적은 줄</p>
+      <div class="scroll"><table class="four">
+        <thead><tr><th>찾은 것</th><th>메뉴로 찾기</th><th>검색으로 찾기</th><th>막힌 까닭</th></tr></thead>
+        <tbody>
+          <tr><th>얇은 이불 (대충 앎)</th><td>누름 3번, 되돌아옴 1번</td><td>누름 3번, 말 바꿈 2번</td><td>검색: 부르는 이름을 모름</td></tr>
+          <tr><th><i class="q">이름을 아는 것</i></th><td><i class="q">누른 횟수, 되돌아온 횟수</i></td><td><i class="q">누른 횟수, 말을 바꾼 횟수</i></td><td><i class="q">막힌 곳과 까닭</i></td></tr>
+          <tr><th><i class="q">애매한 것</i></th><td><i class="q">누른 횟수, 되돌아온 횟수</i></td><td><i class="q">누른 횟수, 말을 바꾼 횟수</i></td><td><i class="q">막힌 곳과 까닭</i></td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ 횟수는 지은 예시이며, 장바구니에 담거나 주문하지 않고 상품 목록이 나오면 멈춤</p>
+    </section>
+
+    <section id="ai">
+      <h2>AI도 읽기 쉬운 정보구조</h2>
+      <p class="lead">말로 찾는 시대에도 정보를 잘 묶고 이름 붙인 서비스가 먼저 발견되는 까닭을 이해함</p>
+
+      <h3>메뉴를 고르지 않는 탐색</h3>
+      <p>네이버 AI탭처럼 말로 물으면, AI가 여러 곳에 흩어진 정보를 모아 답 한 장으로 보여 줌</p>
+      <figure class="fig"><div class="scroll"><ol class="stages">
+        <li><div class="app"><b>AI탭</b><p class="row2"><span>내일 저녁 8시에 3명</span></p><p class="row2"><span>예약되는 파스타집</span></p><em>보내기</em></div><b>물음</b>조건을 한 문장에 담음</li>
+        <li><div class="app"><b>조건</b><p class="row2"><span>날짜</span><span>내일 8시</span></p><p class="row2"><span>인원</span><span>3명</span></p><p class="row2"><span>종류</span><span>파스타집</span></p></div><b>이해함</b>말에서 조건을 뽑아냄</li>
+        <li><div class="app"><b>찾는 중</b><p class="row2"><span>장소 정보</span></p><p class="row2"><span>예약 가능한 시간</span></p><p class="row2"><span>방문자 후기</span></p></div><b>모음</b>장소와 예약 정보를 찾음</li>
+        <li><div class="app"><b>두 곳을 찾았어요</b><p class="row2 hit"><span>가 파스타집</span><span>8시 가능</span></p><p class="row2"><span>나 파스타집</span><span>8시 30분</span></p></div><b>보여 줌</b>고를 만한 것을 추려 줌</li>
+        <li><div class="app"><b>가 파스타집</b><p class="row2"><span>내일 8시, 3명</span></p><em>예약하기</em></div><b>이어 줌</b>예약까지 이어짐</li>
+      </ol></div>
+      <figcaption>사용자는 메뉴를 보지 않지만, 가게마다 종류와 예약 시간이 잘 정리되어 있어야 AI가 찾아낼 수 있음</figcaption></figure>
+      <p class="srcs"><a class="src" href="https://m.seoul.co.kr/news/2026/06/26/20260626500071" target="_blank" rel="noopener" title="출처: 서울신문, 네이버 대화형 검색 AI탭 정식 출시, 2026" aria-label="출처: 서울신문, 네이버 대화형 검색 AI탭 정식 출시, 2026, 새 창으로 열림">출처</a></p>
+
+      <h3>사람과 AI가 읽는 방법</h3>
+      <p>사람은 모양과 자리를 보고 짐작하지만, AI는 적혀 있는 글자와 정해진 형식에 크게 기댐</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>정보</th><th>사람은</th><th>AI가 읽기 쉬우려면</th></tr></thead>
+        <tbody>
+          <tr><th>가격</th><td>크고 굵은 숫자를 보고 가격이라고 알아차림</td><td>“판매가 12,900원”처럼 무엇의 숫자인지 함께 적혀 있어야 함</td></tr>
+          <tr><th>품절</th><td>흐릿해진 사진을 보고 살 수 없다고 짐작함</td><td>“품절”이라는 글자가 있어야 살 수 있는 것과 구분함</td></tr>
+          <tr><th>상품 설명</th><td>사진 속에 적힌 크기와 소재를 눈으로 읽음</td><td>사진 속 글자는 놓칠 수 있으므로 본문에도 글로 적어 둠</td></tr>
+          <tr><th>묶음</th><td>옆에 놓인 상품과 비교해 어떤 종류인지 앎</td><td>제목과 분류 이름이 있어야 무엇에 속하는지 알 수 있음</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>AI도 읽기 쉬운 정보구조의 조건</h3>
+      <p>새로운 비법이 있는 것이 아니라, 사람에게 친절한 구조가 AI에게도 읽기 쉬움</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>조건</th><th>하는 일</th><th>사용자에게도 좋은 까닭</th></tr></thead>
+        <tbody>
+          <tr><th>한 화면에 한 주제</th><td>배송 안내와 반품 안내를 나누고 제목을 분명하게 붙임</td><td>필요한 내용이 있는 곳으로 바로 갈 수 있음</td></tr>
+          <tr><th>같은 것은 같은 이름</th><td>“무료 배송”과 “배송비 0원”을 섞지 않고 하나로 통일함</td><td>다른 혜택인 줄 알고 비교하는 수고가 없어짐</td></tr>
+          <tr><th>중요한 내용은 글로</th><td>크기, 소재, 날짜를 그림에만 넣지 않고 글로도 적음</td><td>글자를 키우거나 소리로 듣는 사람도 내용을 알 수 있음</td></tr>
+          <tr><th>빠짐없는 속성</th><td>상품마다 크기, 색, 재고를 같은 칸에 같은 방식으로 채움</td><td>필터로 좁혔을 때 빠지는 상품이 생기지 않음</td></tr>
+        </tbody>
+      </table></div>
+      <p class="who">※ Google은 생성형 AI 검색에 나오려고 특별한 파일(llms.txt)을 만들거나 글을 잘게 쪼갤 필요가 없다고 안내함</p>
+
+      <h3>AI가 대신 찾아도 메뉴가 필요한 때</h3>
+      <p>말로 묻는 방법은 편하지만, 모든 탐색을 대신하지는 못함</p>
+      <dl class="cases">
+        <div><dt>무엇이 있는지 모를 때</dt><dd>물을 말이 떠오르지 않으면 질문도 할 수 없으므로, 전체를 훑어볼 수 있는 메뉴가 필요함</dd></div>
+        <div><dt>늘 같은 일을 할 때</dt><dd>주문 내역을 보는 것처럼 정해진 일은 문장을 적는 것보다 버튼 한 번이 빠름</dd></div>
+        <div><dt>AI의 답을 확인할 때</dt><dd>추천한 두 곳 말고 다른 곳도 있는지 보려면, 직접 둘러볼 수 있는 목록이 있어야 함</dd></div>
+      </dl>
+
+      <h3>개선한 메뉴 트리의 예</h3>
+      <p>이름과 자리만 몇 군데 바꿔도, 찾는 길이 눈에 띄게 짧아짐</p>
+      <div class="sheet wide"><div class="ba"><div><small>현재</small><ul class="mtree"><li><span>생활</span><ul><li><span>라이프</span></li><li><span>당일 도착</span></li><li><span>기타</span><ul><li><span>물티슈</span></li><li><span>휴지</span></li></ul></li></ul></li></ul></div><div><small>개선</small><ul class="mtree"><li><span>생활용품</span><ul><li><span>휴지와 물티슈</span><ul><li><span>물티슈</span></li><li><span>휴지</span></li></ul></li><li><span>세제</span></li><li><span>욕실용품</span></li></ul></li></ul></div></div><ol>
+        <li><b>자주 찾는 것을 “기타”에서 꺼냄</b><p>카드 소팅에서 네 명 가운데 세 명이 물티슈와 휴지를 따로 묶었음</p></li>
+        <li><b>뜻이 넓은 이름을 바꿈</b><p>“라이프” 대신 안에 든 물건이 떠오르는 “세제”와 “욕실용품”으로 나눔</p></li>
+        <li><b>다른 기준을 필터로 옮김</b><p>“당일 도착”은 종류가 아니므로, 상품 목록 위의 조건으로 바꿈</p></li>
+      </ol></div>
+      <p class="who">※ 실제 쿠팡 메뉴가 아니라 고치는 방법을 보여 주는 예시임</p>
+
+      <h3>산출물에 들어갈 것</h3>
+      <p>현재와 개선 메뉴 트리는 바꾼 곳마다 근거가 붙어 있어야 완성됨</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>들어갈 것</th><th>담을 내용</th><th>스스로 확인할 것</th></tr></thead>
+        <tbody>
+          <tr><th>현재 메뉴 트리</th><td>쿠팡의 한 갈래를 세 층까지 그리고, 이상한 곳에 별표를 붙임</td><td>같은 층의 상자가 같은 높이에 있고 이름을 그대로 옮겼는가</td></tr>
+          <tr><th>개선 메뉴 트리</th><td>세 곳 이상 바꾸고, 바뀐 상자를 다른 색으로 칠함</td><td>한 층에 한 가지 기준만 쓰고, “기타”가 커지지 않았는가</td></tr>
+          <tr><th>바꾼 근거</th><td>카드 소팅 결과나 두 길로 찾은 횟수를 근거로 적음</td><td>“보기 좋아서”가 아니라 찾기 쉬워진 까닭을 적었는가</td></tr>
+          <tr><th>고치고 싶은 점 한 줄</th><td>쿠팡에서 찾기 가장 어려웠던 것을 한 문장으로 적음</td><td>누가, 언제, 왜 헤매는지 알 수 있는가</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3><em class="do">실습</em> 개선 메뉴 트리를 완성해 제출하기</h3>
+      <p>쿠팡 메뉴 트리에서 별표를 붙인 곳을 고쳐 새로 그리고, 짝이 실제로 찾아가는지 확인함</p>
+      <p class="out own"><b>내 과제</b>첫 실습에서 그린 내 갈래의 트리를 고치며, 세 곳 모두 짝이 한 말이나 직접 센 횟수를 근거로 붙임</p>
+      <ol class="todo n4">
+        <li><b>세 곳 고치기</b><p>현재 트리를 모두 고르고 Ctrl과 D(맥은 Cmd와 D)로 복제해 옆에 둠<br>묶음이나 이름을 세 곳 바꾸고, 바꾼 네모만 색을 달리해 근거를 적음</p></li>
+        <li><b>사람과 AI에게 시험하기</b><p>고친 트리만 보여 주고, 내 갈래에서 가장 찾기 어려운 상품이 어디에 있을지 물음<br>AI에게는 아래 예시처럼 글로 적어 줌</p></li>
+        <li><b>PDF로 저장하기</b><p>피그마에서 프레임(F) 하나에 직접 찍은 캡처와 “예시와 다르게 본 점”까지 모두 넣고, 이름을 “4주차_학번”으로 바꿈<br>오른쪽 아래 “내보내기”의 +를 누르고 PDF로 바꿔 내보냄, 본인 이름은 반드시 뺌</p></li>
+        <li><b>폴더에 올리기</b><p><a href="https://drive.google.com/drive/folders/1J6wH6OR6XzlH_v6Bt0gXNRyWyxAuQ6sJ" target="_blank" rel="noopener">제출 폴더</a>에서 4주차를 열고 파일을 올린 뒤, 한 번 열어 봄</p></li>
+      </ol>
+      <p class="out"><b>남길 것</b>4주차 폴더에 올린 PDF 1개</p>
+      <p class="out figma"><b><img src="../images/icons/figma.svg" alt="">피그마</b><a href="https://www.figma.com/files/recent" target="_blank" rel="noopener">내 피그마 파일 열기</a><a href="https://help.figma.com/hc/ko/articles/360041539473" target="_blank" rel="noopener">프레임 만들기</a><a href="https://help.figma.com/hc/ko/articles/360040028114" target="_blank" rel="noopener">PDF로 내보내기</a></p>
+      <p class="ex"><b>예시</b>생활용품에서 바꾼 곳 하나와 근거</p>
+      <div class="scroll"><table class="pairs">
+        <thead><tr><th>지금의 메뉴</th><th>고친 메뉴</th><th>근거</th></tr></thead>
+        <tbody>
+          <tr><th>생활용품 › 화장지/물티슈</th><td>“강아지 용품” 아래에도 강아지 물티슈로 가는 길을 냄</td><td>카드 묶기에서 짝이 강아지를 먼저 떠올림</td></tr>
+          <tr><th><i class="q">이름을 바꿀 곳</i></th><td><i class="q">안에 무엇이 있는지 알 수 있는 새 이름</i></td><td><i class="q">뜻을 몰라 헤맨 사람의 말</i></td></tr>
+          <tr><th><i class="q">자리를 옮길 곳</i></th><td><i class="q">옮긴 자리와 그 아래에 둘 것</i></td><td><i class="q">두 길로 찾을 때 되돌아온 횟수</i></td></tr>
+        </tbody>
+      </table></div>
+      <p class="ex"><b>예시</b>AI에게 시험할 때 적는 말</p>
+      <div class="sheet "><div class="ph"><p class="me"><i class="mk">1</i>아래는 쇼핑 앱의 메뉴야<br>생활용품 › 화장지/물티슈<br>반려동물용품 › 강아지 용품</p><p class="me"><i class="mk">2</i>강아지 물티슈를 사려면 어디부터 볼래?</p><p class="me"><i class="mk">3</i>고른 까닭과 두 번째로 볼 곳도 말해 줘</p></div><ol><li><b>메뉴를 글자로 옮김</b><p>층이 바뀔 때마다 › 를 넣어 적으면, 그림이 없어도 위아래 관계를 알 수 있음</p></li><li><b>답을 알려 주지 않음</b><p>“반려동물에 있지?”처럼 물으면 맞다고 답하기 쉬우므로, 어디부터 볼지만 물음</p></li><li><b>망설인 곳을 찾음</b><p>두 번째로 고른 곳이 짝의 답과 같다면, 그곳에도 길을 내는 것이 좋다는 근거가 됨</p></li></ol></div>
+      <p class="who">※ 짝과 AI가 서로 다른 곳을 고르면 그 메뉴의 이름을 한 번 더 고치고, 바꾸기 전과 후의 답을 함께 적음</p>
+    </section>
+
+    <section id="wrapup" class="panel">
+      <h2>정리</h2>
+      <ol class="cards">
+        <li><b>정보구조는 무엇을 정하나</b><p>무엇을 어디에 묶고 어떻게 부를지 정하며<br>지나가는 순서는 사용자 흐름이 정함</p><div class="tags"><span>#정보구조</span><span>#메뉴 트리</span><span>#사용자 흐름</span></div></li>
+        <li><b>좋은 분류는 누가 정하나</b><p>한 층에 한 가지 기준만 쓰고<br>사용자가 묶는 방식과 쓰는 말을 따름</p><div class="tags"><span>#카드 소팅</span><span>#이름 짓기</span><span>#LATCH</span></div></li>
+        <li><b>AI가 찾아 주면 메뉴는 필요 없나</b><p>정리가 잘된 정보라야 AI도 찾아내고<br>둘러보고 확인하려면 메뉴가 필요함</p><div class="tags"><span>#검색</span><span>#필터</span><span>#AI 탐색</span></div></li>
+      </ol>
+    </section>
+
+    <div class="comment">
+      <p class="refs">※ 참고 자료: <a href="https://www.nngroup.com/articles/card-sorting-definition/" target="_blank" rel="noopener">Nielsen Norman Group</a>, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google 검색 센터</a>, <a href="https://m.seoul.co.kr/news/2026/06/26/20260626500071" target="_blank" rel="noopener">서울신문</a></p>
+    </div>
+
+    <nav class="next" aria-label="이전 다음 강의">
+      <a href="week03.html"><span>이전 강의</span>3주차 · 사용자 조사와 문제 정의</a>
+      <a href="week05.html"><span>다음 강의</span>5주차 · 사용자 흐름과 여정 지도</a>
+    </nav>
+  </main>
+</div>
+
+<!-- 아젠다: 오른쪽 아이콘을 누르면 목차가 레이어로 열림 -->
+<nav class="toc" id="tocBox" aria-label="4주차 아젠다">
+  <div class="toc-layer" id="tocLayer" hidden>
+    <p>4주차 아젠다</p>
+    <ol id="toc">
+      <li><a href="#ia">정보구조와 메뉴 트리</a></li>
+      <li><a href="#label">묶고 이름 짓기</a></li>
+      <li><a href="#find">검색과 필터로 찾기</a></li>
+      <li><a href="#ai">AI도 읽기 쉬운 정보구조</a></li>
+      <li><a href="#wrapup">정리</a></li>
+    </ol>
+  </div>
+  <button class="toc-btn" id="tocBtn" type="button" aria-expanded="false" aria-controls="tocLayer"></button>
+</nav>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="school"><img src="../images/logo.png" alt="">동양미래대학교</p>
+    <p>COPYRIGHT (C) 2026 KIM HEE JEONG ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<script src="../js/agenda-data.js"></script>
+<script src="../js/lecture.js"></script>
+<script src="../js/top.js"></script>
+</body>
+</html>
